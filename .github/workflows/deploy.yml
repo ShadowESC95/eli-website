@@ -10,6 +10,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # the download page lists each product's releases: rebuilt every six hours, so a new release
+  # appears on geteli.tech/download without anyone pushing here
+  schedule:
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: read
@@ -30,6 +34,10 @@ jobs:
           node-version: "20"
           cache: npm
       - run: npm ci
+      - name: Every product's releases, for the download page
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/releases.mjs
       - run: npx next build
       - name: Bypass Jekyll (it eats _next/)
         run: touch out/.nojekyll

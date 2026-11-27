@@ -1,9 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 
-const MARKETPLACE = "https://plugins.geteli.tech";
-const RELEASES = "https://github.com/ShadowESC95/ELI_v2.0/releases/latest";
-const REPO = "https://github.com/ShadowESC95/ELI_v2.0";
+import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
 
 /* Every figure here is checked against the ELI v2 repository: 225 capabilities with 208
    doc-routable — routable OR in_supported_list (per capabilities_doc.py); the raw
@@ -39,26 +37,6 @@ function Field() {
   );
 }
 
-function Nav() {
-  return (
-    <header className="sticky top-0 z-50 backdrop-blur-xl bg-[color:var(--bg)]/70 border-b border-[color:var(--line)]">
-      <nav className="mx-auto max-w-7xl px-6 h-16 flex items-center justify-between">
-        <a href="/" className="flex items-center gap-2.5">
-          <Image src="/eli-icon.png" alt="" width={28} height={28} priority className="rounded-lg logo-glow" />
-          <span className="text-lg font-bold tracking-[.16em] grad">ELI</span>
-        </a>
-        <div className="flex items-center gap-7 text-sm">
-          <a href="#what" className="hidden md:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Capabilities</a>
-          <a href="#how" className="hidden md:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Architecture</a>
-          <a href="#private" className="hidden sm:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Privacy</a>
-          <a href={MARKETPLACE} className="hidden sm:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Marketplace</a>
-          <a href={RELEASES} className="btn btn-primary !py-2 !px-4 !text-sm">Download</a>
-        </div>
-      </nav>
-    </header>
-  );
-}
-
 function Hero() {
   return (
     <section className="relative overflow-hidden">
@@ -78,7 +56,7 @@ function Hero() {
               No telemetry.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href={RELEASES} className="btn btn-primary">Download ELI</a>
+              <a href={DOWNLOAD} className="btn btn-primary">Download ELI</a>
               <a href="#what" className="btn btn-ghost">See what it does</a>
             </div>
           </div>
@@ -398,7 +376,7 @@ function Download() {
           everything else it needs &mdash; point it at a model and it starts.
         </p>
         <div className="mt-11 flex flex-wrap gap-3 justify-center">
-          <a href={RELEASES} className="btn btn-primary">Download the latest release</a>
+          <a href={DOWNLOAD} className="btn btn-primary">Choose your download</a>
           <a href={REPO} className="btn btn-ghost">View on GitHub</a>
         </div>
         <p className="mt-9 text-xs text-[color:var(--mut)] font-[family-name:var(--font-geist-mono)] tracking-widest uppercase">
@@ -406,27 +384,6 @@ function Download() {
         </p>
       </div>
     </section>
-  );
-}
-
-function Footer() {
-  return (
-    <footer>
-      <hr className="rule-fade" />
-      <div className="mx-auto max-w-7xl px-6 py-14 flex flex-col sm:flex-row gap-6 sm:items-center sm:justify-between text-sm">
-        <div className="flex items-center gap-3">
-          <Image src="/eli-icon.png" alt="" width={24} height={24} className="rounded logo-glow" />
-          <p className="text-[color:var(--mut)]">
-            © {new Date().getFullYear()} Jason Fitzgibbon Bridgeman · PolyForm Internal Use
-          </p>
-        </div>
-        <div className="flex gap-7">
-          <a href={MARKETPLACE} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Marketplace</a>
-          <a href={REPO} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">GitHub</a>
-          <a href={RELEASES} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Download</a>
-        </div>
-      </div>
-    </footer>
   );
 }
 
