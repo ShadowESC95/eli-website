@@ -45,8 +45,9 @@ export default function Terms() {
           <>ELI v3 includes every ELI v3 (3.x) update. ELI Legal, ELI VR and ELI Creation Station each
             include their updates through version 1.x. A later major version (such as ELI v4) is a
             separate product.</>,
-          <>The <strong className="text-[color:var(--fg)]">ELI v3 Suite</strong> is ELI v3 with ELI Legal,
-            ELI VR and ELI Creation Station on the same computer, under one key entered in ELI v3.</>,
+          <>The <strong className="text-[color:var(--fg)]">ELI v3 Suite</strong> is ELI v3 with ELI VR and
+            ELI Creation Station on the same computer, under one key entered in ELI v3. It does not include
+            ELI Legal, which is sold on its own.</>,
           <><strong className="text-[color:var(--fg)]">ELI Legal</strong> is a high-risk AI system under
             the EU AI Act (Annex III, point 8(a)), built to assist legal professionals, courts and tribunals.
             Its conformity assessment is not yet complete: until we state in writing that it is, it must not

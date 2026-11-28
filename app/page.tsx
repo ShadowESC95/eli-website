@@ -14,12 +14,12 @@ import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
    becomes Buy; until then it offers the free trial. */
 const PLANS: { id: string; name: string; price: string; blurb: string; covers: string; checkout: string;
   featured?: boolean }[] = [
-  { id: "eli-personal", name: "ELI v3", price: "39.99", checkout: "",
+  { id: "eli-personal", name: "ELI v3", price: "29.99", checkout: "",
     blurb: "The assistant itself: voice, vision, memory, 242 capabilities.",
     covers: "Every ELI v3 (3.x) update included" },
-  { id: "eli-suite", name: "ELI v3 Suite", price: "79.99", checkout: "", featured: true,
-    blurb: "ELI v3 with ELI Legal, ELI VR and ELI Creation Station. Save €69.97 on buying each.",
-    covers: "ELI v3 3.x, and each add-on through 1.x" },
+  { id: "eli-suite", name: "ELI v3 Suite", price: "49.99", checkout: "", featured: true,
+    blurb: "ELI v3 with ELI VR and ELI Creation Station. Save €9.98 on buying each. ELI Legal is sold on its own.",
+    covers: "ELI v3 3.x, and ELI VR and ELI Creation Station through 1.x" },
   { id: "legal-personal", name: "ELI Legal", price: "79.99", checkout: "",
     blurb: "Governed legal case preparation for legal professionals, courts and tribunals: a high-risk AI system under the EU AI Act.",
     covers: "Updates through version 1.x included" },
@@ -231,8 +231,8 @@ function Addons() {
         </h2>
         <p className="mt-7 text-[color:var(--fg-dim)] max-w-2xl leading-relaxed">
           ELI v3 is the core. Each add-on is a product of its own: installed and licensed on its
-          own, with its own seven-day trial. Opened from ELI v3 they share its models, and the
-          ELI v3 Suite includes all three.
+          own, with its own seven-day trial. Opened from ELI v3 they share its models. The ELI v3
+          Suite includes ELI VR and ELI Creation Station; ELI Legal is sold on its own.
         </p>
         <div className="mt-14 grid gap-5 md:grid-cols-3">
           {ADDONS.map((a) => (
