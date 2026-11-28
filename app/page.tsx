@@ -3,10 +3,32 @@ import type { ReactNode } from "react";
 
 import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
 
-/* Every figure here is checked against the ELI v2 repository: 225 capabilities with 208
-   doc-routable — routable OR in_supported_list (per capabilities_doc.py); the raw
-   `routable` field alone counts 184. 166 voices across 45 languages; release pipeline
-   builds .exe, .dmg, and AppImage per platform. */
+/* Every figure here is checked against ELI v3's README: 242 capabilities across 17 areas,
+   five reasoning modes, 36 Kokoro voices (American and British English, Mandarin) on any CPU and
+   Qwen3-TTS in ten languages on a GPU. Its releases ship a Windows installer and portable builds
+   (x64 and Arm), an Apple-silicon .dmg, and a Linux AppImage, .deb and portable build. Prices are
+   eli-licensing's catalogue (euro, VAT included, one computer each). */
+
+/* Fill in each `checkout` with its Stripe Payment Link (eli-licensing offerings) and its button
+   becomes Buy; until then it offers the free trial. */
+const PLANS: { id: string; name: string; price: string; blurb: string; covers: string; checkout: string;
+  featured?: boolean }[] = [
+  { id: "eli-personal", name: "ELI v3", price: "39.99", checkout: "",
+    blurb: "The assistant itself: voice, vision, memory, 242 capabilities.",
+    covers: "Every ELI v3 (3.x) update included" },
+  { id: "eli-suite", name: "ELI v3 Suite", price: "79.99", checkout: "", featured: true,
+    blurb: "ELI v3 with ELI Legal, ELI VR and ELI Creation Station. Save €19.97 on buying each.",
+    covers: "ELI v3 3.x, and each add-on through 1.x" },
+  { id: "legal-personal", name: "ELI Legal", price: "19.99", checkout: "",
+    blurb: "Legal case preparation, for practice, training and evaluation.",
+    covers: "Updates through version 1.x included" },
+  { id: "vr-personal", name: "ELI VR", price: "19.99", checkout: "",
+    blurb: "ELI's rooms as places to stand in, in a headset or on a monitor.",
+    covers: "Updates through version 1.x included" },
+  { id: "creation-personal", name: "ELI Creation Station", price: "19.99", checkout: "",
+    blurb: "Posts, images, games and code, made with ELI beside you.",
+    covers: "Updates through version 1.x included" },
+];
 
 /* The hero visual: ELI's mark is a ring, so the field is a ring with particles
    orbiting INSIDE it and none crossing the boundary. It is the product argument
@@ -43,7 +65,7 @@ function Hero() {
       <div className="mx-auto max-w-7xl px-6 pt-16 pb-16 sm:pt-24 sm:pb-24">
         <div className="grid lg:grid-cols-[1.05fr_.95fr] gap-16 items-center">
           <div>
-            <p className="kicker kicker--bar mb-7">Local-first AI · Windows · macOS · Linux</p>
+            <p className="kicker kicker--bar mb-7">ELI v3 · Local-first AI · Windows · macOS · Linux</p>
             <h1 className="display text-[3rem] sm:text-[4.4rem] lg:text-[5rem]">
               Your AI.<br />
               Your machine.<br />
@@ -51,13 +73,13 @@ function Hero() {
             </h1>
             <p className="mt-8 text-lg text-[color:var(--fg-dim)] max-w-xl leading-relaxed">
               ELI sees your screen, hears you, speaks back, remembers what you told
-              it weeks ago, and does 225 different things on your behalf &mdash;
+              it weeks ago, and does 242 different things on your behalf &mdash;
               running entirely on hardware you own. No account. No subscription.
               No telemetry.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href={DOWNLOAD} className="btn btn-primary">Download ELI</a>
-              <a href="#what" className="btn btn-ghost">See what it does</a>
+              <a href={DOWNLOAD} className="btn btn-primary">Try it free for 7 days</a>
+              <a href="#pricing" className="btn btn-ghost">Pricing</a>
             </div>
           </div>
           <div className="flex justify-center lg:justify-end">
@@ -67,10 +89,10 @@ function Hero() {
 
         <dl className="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8">
           {[
-            ["225", "capabilities · 208 routable"],
-            ["166", "voices · 45 languages"],
-            ["0", "bytes sent anywhere"],
-            ["3", "platforms · three installers"],
+            ["242", "capabilities · 17 areas"],
+            ["5", "reasoning modes · quick to expert"],
+            ["0", "accounts · telemetry · cloud"],
+            ["7", "days free · then pay once"],
           ].map(([n, label]) => (
             <div key={label}>
               <dt className="text-5xl font-extrabold tracking-tighter grad-cyan">{n}</dt>
@@ -135,10 +157,11 @@ function What() {
         </p>
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           <Cell kicker="Voice" title="It hears you and answers aloud" span="lg:col-span-2">
-            Local speech recognition and synthesis, a 166-voice library across 45
-            languages, and character voices with gender-matched fallbacks. Record
-            your own voice and have it speak in that. An animated avatar&rsquo;s
-            mouth follows the audio it is actually producing, not a canned loop.
+            Local speech recognition and synthesis: 36 voices in American and British
+            English and Mandarin on any CPU, and on a GPU with room for it a more
+            human voice in ten languages that can clone yours from a recording. It
+            listens for a wake word you train, over background music, and ducks
+            your media while you speak.
           </Cell>
           <Cell kicker="Gaze" title="It follows where you look">
             Eye tracking, so a spoken &ldquo;click that&rdquo; acts on whatever your
@@ -150,25 +173,25 @@ function What() {
             takes a real look rather than guessing.
           </Cell>
           <Cell kicker="Memory" title="It remembers, and forgets properly" span="lg:col-span-2">
-            Recall runs vector search and keyword search side by side and fuses them
-            by rank, so a half-remembered phrase finds the same memory as a vague
-            description. Memories fade with age unless they keep proving useful,
-            duplicates fold together, and facts you mention in passing are promoted
-            into a knowledge graph.
+            A four-store memory &mdash; a vector index, full-text search, a knowledge
+            graph and working memory &mdash; keeps a living picture of you, read on
+            every turn. Active projects stay current while abandoned ones fade, and
+            &ldquo;what did we talk about last week&rdquo; is answered from the record.
           </Cell>
-          <Cell kicker="Action" title="225 things it can actually do" span="lg:col-span-2">
-            Open and drive applications, control media, manage files, write and debug
-            code, search the web when you allow it, watch for events and act on them,
-            and run scheduled work overnight while you sleep.
+          <Cell kicker="Action" title="242 things it can actually do" span="lg:col-span-2">
+            Open and drive applications and windows, control media, manage files,
+            write and debug code, search the web when you allow it, keep its own
+            calendar and reminders, and run scheduled work overnight. If an app is
+            missing, it offers to install it.
           </Cell>
           <Cell kicker="Reasoning" title="It thinks harder when it needs to">
-            Five reasoning depths with per-mode budgets and confidence-driven
-            escalation. Simple stays fast; hard gets the time it deserves.
+            Five modes, Quick to Expert, chosen by how deep the question is. When
+            the evidence is weak it gathers again and escalates before answering.
           </Cell>
-          <Cell kicker="Agents" title="It writes its own tools">
-            Specialist agents run in parallel on a real orchestrator with retries,
-            fallbacks and timeouts. Ask for a new agent and ELI writes it, validates
-            it, and registers it live.
+          <Cell kicker="Agents" title="It maintains itself">
+            Specialist agents run on an orchestrator with parallelism, retries and
+            fallback. It logs its own failures and can patch its own code, with
+            automatic rollback.
           </Cell>
           <Cell kicker="Training" title="Fine-tune it on your work">
             LoRA and QLoRA training with a guided wizard, on your own GPU. The
@@ -179,6 +202,102 @@ function What() {
             each scanned, sandboxed, and required to ask before it acts.
           </Cell>
         </div>
+      </div>
+    </section>
+  );
+}
+
+const ADDONS: { name: string; tagline: string; detail: string }[] = [
+  { name: "ELI Legal",
+    tagline: "Governed legal case preparation: the papers in a dispute, checked law, a source-linked analysis.",
+    detail: "Sold for practice, training and evaluation." },
+  { name: "ELI VR",
+    tagline: "ELI's rooms as places to stand in: in a headset, or on a monitor.",
+    detail: "Talk to ELI where it is, and ask it to build in its rooms." },
+  { name: "ELI Creation Station",
+    tagline: "Platform content, images, video, games and code, made on your own computer, with ELI beside you.",
+    detail: "An early release: posts, images, game designs and browser games, and code today; video and music to come." },
+];
+
+function Addons() {
+  return (
+    <section id="addons">
+      <hr className="rule-fade" />
+      <div className="mx-auto max-w-7xl px-6 py-28">
+        <p className="kicker kicker--bar mb-6">Add-ons</p>
+        <h2 className="display text-[2.2rem] sm:text-5xl max-w-3xl">
+          One core.<br /><span className="grad">Products that build on it.</span>
+        </h2>
+        <p className="mt-7 text-[color:var(--fg-dim)] max-w-2xl leading-relaxed">
+          ELI v3 is the core. Each add-on is a product of its own: installed and licensed on its
+          own, with its own seven-day trial. Opened from ELI v3 they share its models, and the
+          ELI v3 Suite includes all three.
+        </p>
+        <div className="mt-14 grid gap-5 md:grid-cols-3">
+          {ADDONS.map((a) => (
+            <div key={a.name} className="card card-hover p-7 flex flex-col">
+              <p className="kicker mb-3.5">Add-on · €19.99</p>
+              <h3 className="text-lg font-semibold tracking-tight mb-3">{a.name}</h3>
+              <p className="text-[color:var(--fg-dim)] leading-relaxed text-[.95rem]">{a.tagline}</p>
+              <p className="mt-3 text-sm text-[color:var(--mut)] leading-relaxed flex-1">{a.detail}</p>
+              <a href={DOWNLOAD} className="mt-6 text-sm text-[color:var(--accent)] hover:underline">Download &rarr;</a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Pricing() {
+  const [core, suite, ...addons] = PLANS;
+  const card = (p: (typeof PLANS)[number], big: boolean) => (
+    <div key={p.id} className={`card p-7 ${big ? "sm:p-9" : ""} flex flex-col ${p.featured ? "border-[color:var(--accent)] shadow-[var(--glow)]" : ""}`}>
+      <div className="flex items-center gap-3">
+        <h3 className={`${big ? "text-2xl" : "text-lg"} font-semibold tracking-tight`}>{p.name}</h3>
+        {p.featured && <span className="chip !text-[10px] !px-2 !py-0.5">Best value</span>}
+      </div>
+      <p className="mt-4">
+        <span className={`${big ? "text-5xl" : "text-4xl"} font-extrabold tracking-tighter grad-cyan`}>€{p.price}</span>
+        <span className="ml-2 text-sm text-[color:var(--mut)]">one computer · pay once</span>
+      </p>
+      <p className="mt-4 text-[color:var(--fg-dim)] leading-relaxed text-[.95rem] flex-1">{p.blurb}</p>
+      <ul className="mt-5 space-y-2 text-sm text-[color:var(--fg-dim)]">
+        {["7 days free from first use", p.covers, "Works offline: no account, no subscription"].map((t) => (
+          <li key={t} className="flex gap-2.5">
+            <span aria-hidden className="dot-cyan mt-[.45rem] h-1.5 w-1.5 rounded-full shrink-0" />{t}
+          </li>
+        ))}
+      </ul>
+      <a href={p.checkout || DOWNLOAD} className={`btn ${p.featured || big ? "btn-primary" : "btn-ghost"} mt-7 justify-center`}>
+        {p.checkout ? `Buy ${p.name}` : "Try it free for 7 days"}
+      </a>
+    </div>
+  );
+  return (
+    <section id="pricing">
+      <hr className="rule-fade" />
+      <div className="mx-auto max-w-7xl px-6 py-28">
+        <p className="kicker kicker--bar mb-6">Pricing</p>
+        <h2 className="display text-[2.2rem] sm:text-5xl max-w-3xl">
+          Pay once.<br /><span className="grad">Keep it on your machine.</span>
+        </h2>
+        <p className="mt-7 text-[color:var(--fg-dim)] max-w-2xl leading-relaxed">
+          Every product runs free for seven days from its first use. After that, a licence covers
+          one computer, which gets its own key: it works without the internet, and nothing checks in.
+        </p>
+        <div className="mt-14 grid gap-5 lg:grid-cols-2">
+          {card(core, true)}
+          {card(suite, true)}
+        </div>
+        <div className="mt-5 grid gap-5 md:grid-cols-3">
+          {addons.map((p) => card(p, false))}
+        </div>
+        <p className="mt-10 text-sm text-[color:var(--mut)] leading-relaxed max-w-3xl">
+          Prices in euro, VAT included.
+          {PLANS.every((p) => !p.checkout) && " Online checkout opens shortly; until then, every product runs free for seven days."}
+          {" "}Three or more computers are priced separately: pricing for teams is coming soon.
+        </p>
       </div>
     </section>
   );
@@ -232,7 +351,7 @@ function How() {
               run in parallel where they help.
             </Step>
             <Step n="04" title="Act">
-              One of 225 capabilities runs &mdash; opening an app, editing a file,
+              One of 242 capabilities runs &mdash; opening an app, editing a file,
               calling an MCP tool, scheduling work for tonight.
             </Step>
             <Step n="05" title="Verify">
@@ -328,13 +447,13 @@ function Marketplace() {
 
 function Specs() {
   const rows: [string, string][] = [
-    ["Platforms", "Windows (.exe), macOS (.dmg), Linux (AppImage)"],
-    ["Models", "Any GGUF model, loaded locally. Ollama supported."],
-    ["Acceleration", "NVIDIA (CUDA), AMD (Vulkan or ROCm), Intel Arc (Vulkan), or CPU only"],
+    ["Platforms", "Windows (installer or portable, x64 and Arm), macOS (Apple silicon), Linux (AppImage, .deb, portable)"],
+    ["Models", "Any local GGUF model; ELI sizes it to the hardware it finds"],
+    ["Acceleration", "NVIDIA (CUDA), AMD (Vulkan or ROCm), Intel Arc (Vulkan), Apple Metal, or CPU only"],
     ["Fine-tuning", "LoRA / QLoRA with 4-bit quantisation, on your own GPU"],
-    ["Storage", "Local SQLite plus a FAISS vector index"],
+    ["Storage", "Local SQLite, a FAISS vector index and a knowledge graph"],
     ["Network", "Offline by default; every route gated at one chokepoint"],
-    ["Licence", "Source-available under PolyForm Internal Use"],
+    ["Licence", "7 days free from first use, then a licence for each computer. Pay once; no subscription."],
   ];
   return (
     <section>
@@ -394,8 +513,10 @@ export default function Home() {
       <Hero />
       <Ticker />
       <What />
+      <Addons />
       <How />
       <Private />
+      <Pricing />
       <Marketplace />
       <Specs />
       <Download />
