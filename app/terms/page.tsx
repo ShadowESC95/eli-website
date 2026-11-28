@@ -47,8 +47,11 @@ export default function Terms() {
             separate product.</>,
           <>The <strong className="text-[color:var(--fg)]">ELI v3 Suite</strong> is ELI v3 with ELI Legal,
             ELI VR and ELI Creation Station on the same computer, under one key entered in ELI v3.</>,
-          <><strong className="text-[color:var(--fg)]">ELI Legal</strong> is sold for practice, training
-            and evaluation only. It is not legal advice and must not be relied on for real matters.</>,
+          <><strong className="text-[color:var(--fg)]">ELI Legal</strong> is a high-risk AI system under
+            the EU AI Act (Annex III, point 8(a)), built to assist legal professionals, courts and tribunals.
+            Its conformity assessment is not yet complete: until we state in writing that it is, it must not
+            be used where a conformity-assessed system is required. It is not legal advice, and you remain
+            responsible for every decision. Its licence sets out these terms in full.</>,
           <><strong className="text-[color:var(--fg)]">ELI Creation Station</strong> is an early release.
             What it does today is described on its download page; features described as coming later are
             not part of a purchase until they are released.</>,

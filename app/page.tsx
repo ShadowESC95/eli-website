@@ -18,16 +18,16 @@ const PLANS: { id: string; name: string; price: string; blurb: string; covers: s
     blurb: "The assistant itself: voice, vision, memory, 242 capabilities.",
     covers: "Every ELI v3 (3.x) update included" },
   { id: "eli-suite", name: "ELI v3 Suite", price: "79.99", checkout: "", featured: true,
-    blurb: "ELI v3 with ELI Legal, ELI VR and ELI Creation Station. Save €19.97 on buying each.",
+    blurb: "ELI v3 with ELI Legal, ELI VR and ELI Creation Station. Save €69.97 on buying each.",
     covers: "ELI v3 3.x, and each add-on through 1.x" },
-  { id: "legal-personal", name: "ELI Legal", price: "19.99", checkout: "",
-    blurb: "Legal case preparation, for practice, training and evaluation.",
+  { id: "legal-personal", name: "ELI Legal", price: "79.99", checkout: "",
+    blurb: "Governed legal case preparation for legal professionals, courts and tribunals: a high-risk AI system under the EU AI Act.",
     covers: "Updates through version 1.x included" },
-  { id: "vr-personal", name: "ELI VR", price: "19.99", checkout: "",
+  { id: "vr-personal", name: "ELI VR", price: "9.99", checkout: "",
     blurb: "ELI's rooms as places to stand in, in a headset or on a monitor.",
     covers: "Updates through version 1.x included" },
   { id: "creation-personal", name: "ELI Creation Station", price: "19.99", checkout: "",
-    blurb: "Posts, images, games and code, made with ELI beside you.",
+    blurb: "Posts, images, films and ads with sound, voices and music, games and code, made with ELI beside you.",
     covers: "Updates through version 1.x included" },
 ];
 
@@ -208,16 +208,16 @@ function What() {
   );
 }
 
-const ADDONS: { name: string; tagline: string; detail: string }[] = [
-  { name: "ELI Legal",
+const ADDONS: { name: string; price: string; tagline: string; detail: string }[] = [
+  { name: "ELI Legal", price: "79.99",
     tagline: "Governed legal case preparation: the papers in a dispute, checked law, a source-linked analysis.",
-    detail: "Sold for practice, training and evaluation." },
-  { name: "ELI VR",
+    detail: "For legal professionals, courts and tribunals: a high-risk AI system under the EU AI Act (Annex III, point 8(a)). Its conformity assessment is not yet complete; until it is, its licence says where it must not be used." },
+  { name: "ELI VR", price: "9.99",
     tagline: "ELI's rooms as places to stand in: in a headset, or on a monitor.",
     detail: "Talk to ELI where it is, and ask it to build in its rooms." },
-  { name: "ELI Creation Station",
+  { name: "ELI Creation Station", price: "19.99",
     tagline: "Platform content, images, video, games and code, made on your own computer, with ELI beside you.",
-    detail: "An early release: posts, images, game designs and browser games, and code today; video and music to come." },
+    detail: "Films and ads with sound, voice-overs and music made on your computer, posts with a content calendar, images, games and code." },
 ];
 
 function Addons() {
@@ -237,7 +237,7 @@ function Addons() {
         <div className="mt-14 grid gap-5 md:grid-cols-3">
           {ADDONS.map((a) => (
             <div key={a.name} className="card card-hover p-7 flex flex-col">
-              <p className="kicker mb-3.5">Add-on · €19.99</p>
+              <p className="kicker mb-3.5">Add-on · €{a.price}</p>
               <h3 className="text-lg font-semibold tracking-tight mb-3">{a.name}</h3>
               <p className="text-[color:var(--fg-dim)] leading-relaxed text-[.95rem]">{a.tagline}</p>
               <p className="mt-3 text-sm text-[color:var(--mut)] leading-relaxed flex-1">{a.detail}</p>
