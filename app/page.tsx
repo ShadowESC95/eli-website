@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
@@ -297,6 +298,8 @@ function Pricing() {
           Prices in euro, VAT included.
           {PLANS.every((p) => !p.checkout) && " Online checkout opens shortly; until then, every product runs free for seven days."}
           {" "}Three or more computers are priced separately: pricing for teams is coming soon.
+          {" "}Buying is under the <Link href="/terms/" className="text-[color:var(--accent)] hover:underline">Terms of Sale</Link>;
+          {" "}see also the <Link href="/privacy/" className="text-[color:var(--accent)] hover:underline">Privacy Notice</Link>.
         </p>
       </div>
     </section>

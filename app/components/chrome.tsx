@@ -43,6 +43,8 @@ export function Footer() {
           <a href={MARKETPLACE} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Marketplace</a>
           <a href={REPO} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">GitHub</a>
           <Link href={DOWNLOAD} className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Download</Link>
+          <Link href="/terms/" className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Terms</Link>
+          <Link href="/privacy/" className="text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Privacy</Link>
         </div>
       </div>
     </footer>
