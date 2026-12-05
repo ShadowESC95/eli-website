@@ -17,7 +17,7 @@ export function Nav({ home = true }: { home?: boolean }) {
         </Link>
         <div className="flex items-center gap-7 text-sm">
           <a href={at("#what")} className="hidden lg:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Capabilities</a>
-          <a href={at("#addons")} className="hidden md:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Add-ons</a>
+          <a href={at("#products")} className="hidden md:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Products</a>
           <a href={at("#pricing")} className="hidden sm:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Pricing</a>
           <a href={at("#private")} className="hidden lg:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Privacy</a>
           <a href={MARKETPLACE} className="hidden sm:block text-[color:var(--fg-dim)] hover:text-[color:var(--accent)] transition">Marketplace</a>

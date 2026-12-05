@@ -208,41 +208,46 @@ function What() {
   );
 }
 
-const ADDONS: { name: string; price: string; tagline: string; detail: string }[] = [
-  { name: "ELI Legal", price: "79.99",
-    tagline: "Governed legal case preparation: the papers in a dispute, checked law, a source-linked analysis.",
-    detail: "For legal professionals, courts and tribunals: a high-risk AI system under the EU AI Act (Annex III, point 8(a)). Its conformity assessment is not yet complete; until it is, its licence says where it must not be used." },
-  { name: "ELI VR", price: "9.99",
-    tagline: "ELI's rooms as places to stand in: in a headset, or on a monitor.",
-    detail: "Talk to ELI where it is, and ask it to build in its rooms." },
-  { name: "ELI Creation Station", price: "19.99",
-    tagline: "Platform content, images, video, games and code, made on your own computer, with ELI beside you.",
-    detail: "Films and ads with sound, voice-overs and music made on your computer, posts with a content calendar, images, games and code." },
+const PRODUCTS: { name: string; href: string; price: string; kind: string; img: string; tagline: string }[] = [
+  { name: "ELI v3", href: "/eli-v3/", price: "€29.99", kind: "The core", img: "/images/v3/model-chooser.webp",
+    tagline: "The assistant itself: voice, vision, memory and 242 capabilities, any local model sized to your hardware." },
+  { name: "ELI VR", href: "/eli-vr/", price: "€9.99", kind: "Add-on", img: "/images/vr/core-room.webp",
+    tagline: "ELI's rooms as places to stand in, in a PC VR headset or on a monitor; ELI in the room when ELI v3 runs beside it." },
+  { name: "ELI Creation Station", href: "/creation-station/", price: "€19.99", kind: "Add-on", img: "/images/creation/home.webp",
+    tagline: "Posts for eight platforms, films and ads with sound, music, editing and games, made on your own computer." },
+  { name: "ELI Legal", href: "/eli-legal/", price: "€79.99", kind: "Sold on its own", img: "/images/legal/workflow.webp",
+    tagline: "Governed legal case preparation for a named human to review. High-risk AI under the EU AI Act; conformity assessment not yet complete." },
+  { name: "ELI v2", href: "/eli-v2/", price: "Free", kind: "Open source", img: "/images/v2/chat.webp",
+    tagline: "The earlier generation of ELI, free under Apache-2.0: local, private, any GGUF model." },
 ];
 
-function Addons() {
+function Products() {
   return (
-    <section id="addons">
+    <section id="products">
       <hr className="rule-fade" />
       <div className="mx-auto max-w-7xl px-6 py-28">
-        <p className="kicker kicker--bar mb-6">Add-ons</p>
+        <p className="kicker kicker--bar mb-6">Products</p>
         <h2 className="display text-[2.2rem] sm:text-5xl max-w-3xl">
           One core.<br /><span className="grad">Products that build on it.</span>
         </h2>
         <p className="mt-7 text-[color:var(--fg-dim)] max-w-2xl leading-relaxed">
-          ELI v3 is the core. Each add-on is a product of its own: installed and licensed on its
-          own, with its own seven-day trial. Opened from ELI v3 they share its models. The ELI v3
-          Suite includes ELI VR and ELI Creation Station; ELI Legal is sold on its own.
+          ELI v3 is the core. Each add-on is a product of its own: installed and licensed on its own, with its own
+          seven-day trial, and opened from ELI v3 they share its models. The ELI v3 Suite includes ELI VR and ELI
+          Creation Station; ELI Legal is sold on its own; ELI v2 is free and open source. Each page shows the program
+          itself, what it needs and what it runs best on.
         </p>
-        <div className="mt-14 grid gap-5 md:grid-cols-3">
-          {ADDONS.map((a) => (
-            <div key={a.name} className="card card-hover p-7 flex flex-col">
-              <p className="kicker mb-3.5">Add-on · €{a.price}</p>
-              <h3 className="text-lg font-semibold tracking-tight mb-3">{a.name}</h3>
-              <p className="text-[color:var(--fg-dim)] leading-relaxed text-[.95rem]">{a.tagline}</p>
-              <p className="mt-3 text-sm text-[color:var(--mut)] leading-relaxed flex-1">{a.detail}</p>
-              <a href={DOWNLOAD} className="mt-6 text-sm text-[color:var(--accent)] hover:underline">Download &rarr;</a>
-            </div>
+        <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {PRODUCTS.map((a) => (
+            <Link key={a.name} href={a.href} className="card card-hover overflow-hidden flex flex-col group">
+              <Image src={a.img} alt={`${a.name}, as it looks`} width={1480} height={920}
+                     className="w-full h-auto aspect-[16/10] object-cover object-top border-b border-[color:var(--line)]" />
+              <div className="p-7 flex flex-col flex-1">
+                <p className="kicker mb-3.5">{a.kind} · {a.price}</p>
+                <h3 className="text-lg font-semibold tracking-tight mb-3">{a.name}</h3>
+                <p className="text-[color:var(--fg-dim)] leading-relaxed text-[.95rem] flex-1">{a.tagline}</p>
+                <span className="mt-6 text-sm text-[color:var(--accent)] group-hover:underline">Details, requirements and pictures &rarr;</span>
+              </div>
+            </Link>
           ))}
         </div>
       </div>
@@ -451,7 +456,7 @@ function Marketplace() {
 function Specs() {
   const rows: [string, string][] = [
     ["Platforms", "Windows (installer or portable, x64 and Arm), macOS (Apple silicon), Linux (AppImage, .deb, portable)"],
-    ["Models", "Any local GGUF model; ELI sizes it to the hardware it finds"],
+    ["Models", "22 open models offered by hardware tier at first launch, each shown with where it runs on your computer, or any local GGUF; ELI sizes it to the hardware it finds"],
     ["Acceleration", "NVIDIA (CUDA), AMD (Vulkan or ROCm), Intel Arc (Vulkan), Apple Metal, or CPU only"],
     ["Fine-tuning", "LoRA / QLoRA with 4-bit quantisation, on your own GPU"],
     ["Storage", "Local SQLite, a FAISS vector index and a knowledge graph"],
@@ -516,7 +521,7 @@ export default function Home() {
       <Hero />
       <Ticker />
       <What />
-      <Addons />
+      <Products />
       <How />
       <Private />
       <Pricing />
