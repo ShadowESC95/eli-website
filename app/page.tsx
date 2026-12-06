@@ -218,7 +218,7 @@ const PRODUCTS: { name: string; href: string; price: string; kind: string; img: 
   { name: "ELI Legal", href: "/eli-legal/", price: "€79.99", kind: "Sold on its own", img: "/images/legal/workflow.webp",
     tagline: "Governed legal case preparation for a named human to review. High-risk AI under the EU AI Act; conformity assessment not yet complete." },
   { name: "ELI v2", href: "/eli-v2/", price: "Free", kind: "Open source", img: "/images/v2/chat.webp",
-    tagline: "The earlier generation of ELI, free under Apache-2.0: local, private, any GGUF model." },
+    tagline: "The earlier generation of ELI, free and open source (AGPL-3.0): local, private, any GGUF model." },
 ];
 
 function Products() {
@@ -456,7 +456,7 @@ function Marketplace() {
 function Specs() {
   const rows: [string, string][] = [
     ["Platforms", "Windows (installer or portable, x64 and Arm), macOS (Apple silicon), Linux (AppImage, .deb, portable)"],
-    ["Models", "22 open models offered by hardware tier at first launch, each shown with where it runs on your computer, or any local GGUF; ELI sizes it to the hardware it finds"],
+    ["Models", "Open chat, vision and memory models offered for your hardware at first launch, fast, normal or large, each shown with where it runs on your computer, or any local GGUF; ELI sizes it to the hardware it finds"],
     ["Acceleration", "NVIDIA (CUDA), AMD (Vulkan or ROCm), Intel Arc (Vulkan), Apple Metal, or CPU only"],
     ["Fine-tuning", "LoRA / QLoRA with 4-bit quantisation, on your own GPU"],
     ["Storage", "Local SQLite, a FAISS vector index and a knowledge graph"],

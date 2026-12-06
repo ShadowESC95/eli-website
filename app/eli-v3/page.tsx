@@ -24,11 +24,11 @@ const p: ProductInfo = {
     "An assistant that sees your screen, hears you, speaks back, remembers, and does 242 different things on your behalf — entirely on hardware you own.",
   intro: [
     "ELI is a whole pipeline, not a chat box: every turn is understood, the memory relevant to it is gathered, an action is chosen, and the result is checked against the evidence before it reaches you. Specialist agents run beside the model; grounding guards stop it claiming an action it never took.",
-    "It is model-agnostic. Point it at any GGUF model, or let the setup offer one: 22 open models by hardware tier, each shown with where it would run on your computer, and one recommended. A mixture-of-experts model runs on a small graphics card with its experts in RAM — a 35B-A3B model on one 8 GB card.",
+    "It is model-agnostic. Point it at any GGUF model, or let the setup offer one: open models for your hardware, from a computer with no graphics card of its own to a workstation, each tier's offered as fast, normal and large, each shown with where it would run on your computer and one recommended — and a vision model and the memory embedder chosen the same way. A mixture-of-experts model runs on a small graphics card with its experts in RAM — a 35B-A3B model on one 8 GB card.",
   ],
   shots: [
-    { src: "/images/v3/model-chooser.webp", w: 1100, h: 720, alt: "ELI's first-launch model chooser listing models by hardware tier",
-      caption: "First launch: every model by tier, with where it would run on this computer (here, an 8 GB graphics card) and one recommended. Each is Apache-2.0 or MIT, checked against its published checksum, and kept with its licence." },
+    { src: "/images/v3/model-chooser.webp", w: 1100, h: 720, alt: "ELI's first-launch model chooser: chat models by hardware tier and role, with tabs for vision and memory",
+      caption: "First launch: the chat models for this computer's tier (here, an 8 GB graphics card) as fast, normal and large, each with where it would run, one recommended; vision and memory have tabs of their own. Each is Apache-2.0 or MIT, checked against its published checksum, and kept with its licence." },
     { src: "/images/v3/chat.webp", w: W, h: H, alt: "ELI's main window with the chat", caption: "The main window: chat, voice, wake word, reasoning modes and the switches for network, control, screen watching and gaze." },
     { src: "/images/v3/elis-world.webp", w: W, h: H, alt: "ELI's World: ELI's rooms and its state", caption: "ELI's World: the rooms ELI lives in, where it is, its expression and what it is attending to." },
     { src: "/images/v3/extensions.webp", w: W, h: H, alt: "Extensions: plugins, MCP servers and the marketplace", caption: "Extensions: plugins and MCP servers, each scanned, sandboxed and asking before it acts." },
@@ -62,17 +62,18 @@ const p: ProductInfo = {
     ["Windows note", "The builds are not yet code-signed: SmartScreen warns, and a PC with Smart App Control on refuses ELI's engine library (ELI opens and says so)."],
   ],
   hardware: {
-    title: "Pick by the memory your computer gives a model",
-    intro: "The tier is your graphics cards' free memory together, or your RAM when there is no graphics card or it shares the RAM. Every model can be chosen on any machine; the setup says where each would run on yours.",
+    title: "Pick by the hardware you have",
+    intro: "A computer whose graphics share its memory, or that has none (the processor alone, integrated graphics, a Mac), is the first tier; with a graphics card, the tier is the cards' free memory together. Each tier offers its models as fast, normal and large. Every model can be chosen on any machine; the setup says where each would run on yours.",
     table: {
-      headers: ["Tier", "Typical hardware", "Among the models offered", "On such a machine"],
+      headers: ["Your computer", "Fast", "Normal", "Large"],
       rows: [
-        ["Up to 4 GB", "Laptops, integrated graphics, 4 GB cards, no graphics card", "Phi-4-mini, Qwen3.5-4B, Gemma 4 E2B/E4B, Granite 4.2 3B, SmolLM3-3B", "Whole on the card; on the processor without one"],
-        ["4 to 12 GB", "6–12 GB cards (an RTX 2060 Super, 3060, 4060)", "Qwen3.5-9B, Gemma 4 12B, Granite 4.2 8B, OLMo 3 7B, Ministral 3 14B, Phi-4", "Dense models whole on the card; Qwen3.6-35B-A3B, gpt-oss-20b and Gemma 4 26B-A4B with their experts in RAM"],
-        ["12 to 24 GB", "16–24 GB cards, or two smaller ones", "Qwen3.8-27B, Gemma 4 31B, OLMo 3.1 32B, Granite 4.2 30B", "Whole on the card"],
-        ["24 GB or more", "Workstations, several cards, large unified memory", "gpt-oss-120b, Qwen3.5-122B-A10B, Mistral Small 4 119B", "Mixtures of experts with their experts in RAM where the cards cannot hold them"],
+        ["No graphics card of its own: the processor, integrated graphics, a Mac", "Qwen3.5-2B, Gemma 4 E2B", "Qwen3.5-4B, Phi-4-mini, Ministral 3 3B", "gpt-oss-20b, Qwen3.6-35B-A3B (mixtures of experts, quick on the processor)"],
+        ["A graphics card with up to 4 GB", "Qwen3.5-2B, Gemma 4 E2B", "Qwen3.5-4B, Phi-4-mini", "Qwen3.6-35B-A3B, gpt-oss-20b with their experts in RAM"],
+        ["4 to 12 GB (an RTX 2060 Super, 3060, 4060)", "Qwen3.5-4B, Gemma 4 E4B", "Qwen3.5-9B, Ministral 3 8B, Gemma 4 12B", "Qwen3.6-35B-A3B, gpt-oss-20b (experts in RAM), Phi-4"],
+        ["12 to 24 GB", "Qwen3.5-9B, gpt-oss-20b", "Ministral 3 14B, Phi-4, Qwen3.8-27B", "Qwen3.6-35B-A3B, Gemma 4 26B-A4B, Inkling 2 Mini"],
+        ["24 GB or more", "Qwen3.6-35B-A3B, gpt-oss-20b", "Qwen3.8-27B, Gemma 4 31B, Olmo 3.1 32B", "gpt-oss-120b, Qwen3.5-122B-A10B, Mistral Small 4 119B"],
       ],
-      note: "All 22 are under Apache-2.0 or MIT, pinned to a revision, checked by SHA-256 as they download and kept with their licence. Any other GGUF works too.",
+      note: "Every one is under Apache-2.0 or MIT, from its maker or unsloth on Hugging Face, pinned to a revision, checked by SHA-256 as it downloads and kept with its licence. Vision models (Qwen3.5 and Gemma 4, with their projectors) and five embedders for ELI's memory are offered the same way. Any other GGUF works too.",
     },
   },
   status: [
