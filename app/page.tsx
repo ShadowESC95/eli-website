@@ -219,6 +219,8 @@ const PRODUCTS: { name: string; href: string; price: string; kind: string; img: 
     tagline: "Governed legal case preparation for a named human to review. High-risk AI under the EU AI Act; conformity assessment not yet complete." },
   { name: "ELI v2", href: "/eli-v2/", price: "Free", kind: "Open source", img: "/images/v2/chat.webp",
     tagline: "The earlier generation of ELI, free and open source (AGPL-3.0): local, private, any GGUF model." },
+  { name: "ELI on your network", href: "/web-app/", price: "Included", kind: "In ELI v3 and v2", img: "/images/web/overview.webp",
+    tagline: "ELI's own web server and web app: ELI on your phone and every browser at home, with chat, a smart-home server, research and a tamper-evident audit trail." },
 ];
 
 function Products() {

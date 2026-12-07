@@ -24,6 +24,49 @@ const p: ProductInfo = {
     "It runs on its own with its own licence, or ELI v3 opens it in place of its own window and lends it ELI v3's model, voices and hearing. One main language model stays loaded; heavier specialists load only for the job that needs them.",
     "Each machine is placed in a tier, from processor only to workstation, and anything this machine cannot run is shown greyed with the reason. Every output is recorded with the models that made it and their licences, in a tamper-evident ledger.",
   ],
+  stats: [
+    { value: "8", label: "social platforms written for from one brief, each within its own limit" },
+    { value: "10", label: "film and ad templates, exported as one MP4 with picture, voice, music and captions" },
+    { value: "8", label: "moods of music composed on your computer, no model needed" },
+    { value: "6", label: "ready-made browser games, and a studio to design your own" },
+  ],
+  sections: [
+    { kicker: "Socials", title: "One brief, every platform.",
+      body: [
+        "Write once and get posts for X, Threads, Bluesky, Instagram, TikTok, LinkedIn, Facebook and YouTube, each within that platform's limit and in your brand's voice. A content calendar with a month view keeps them planned and exports to any calendar app.",
+        "Platform cards cut one picture to each platform's shape (4:5, 9:16, 16:9, square) with your words, a colour look and your logo. Creation Station never posts for you and never reads your accounts.",
+      ],
+      shot: { src: "/images/creation/socials.webp", w: W, h: H, alt: "The Socials studio", caption: "Socials: posts for eight platforms from one brief." } },
+    { kicker: "Film", title: "Films and ads with sound, on any machine.",
+      body: [
+        "Scenes, camera moves, transitions, on-screen words and a colour look on a timeline of picture, voice, music, effects and captions, with a preview that plays exactly what will be written. Ten templates, from a product launch ad to a cinematic trailer, in the shapes each platform shows best.",
+        "The 1-click ad maker asks a few questions, then plans the ad, makes a picture for every scene, has a voice read it, composes music under it, adds captions and writes the MP4. Captions are also saved as .srt and .vtt.",
+      ],
+      shot: { src: "/images/creation/film.webp", w: W, h: H, alt: "The Film studio", caption: "Film: plan, produce and export one MP4." } },
+    { kicker: "Audio", title: "Voice-overs, music and sound effects.",
+      body: [
+        "Voice-overs in ELI v3's voices when ELI v3 runs on the computer, in Piper voices you have, or in the computer's own speech; ELI can write the script from a brief. Music is composed on the machine itself in eight moods, from three seconds to ten minutes, with tempo, key and instruments chosen.",
+      ],
+      shot: { src: "/images/creation/audio.webp", w: W, h: H, alt: "The Audio studio", caption: "Audio: voice-overs, music and effects." } },
+    { kicker: "Images and editing", title: "Pictures and edits without a cloud service.",
+      body: [
+        "The procedural renderer makes scenes, posters, emblems and abstracts from your words on every machine, with a style, a kind of picture and a palette; up to eight per job. The editor crops to each platform's shape, applies ten colour looks, and adds words and your logo, without touching the original.",
+        "A local diffusion image model is supported through a worker process; in this release it is not yet set up for you, so pictures come from the procedural renderer out of the box.",
+      ],
+      shot: { src: "/images/creation/editing.webp", w: W, h: H, alt: "The Editing studio", caption: "Editing: crops, colour looks, words and your logo." } },
+    { kicker: "Games and code", title: "Play, design and build.",
+      body: [
+        "Six ready-made games play in a browser on any machine. With a main language model, the Games studio designs one from a pitch, and the coding agent writes and runs code and its tests.",
+      ],
+      shot: { src: "/images/creation/games.webp", w: W, h: H, alt: "The Games studio", caption: "Games: ready-made ones, or design your own." } },
+  ],
+  faq: [
+    { q: "Do I need ELI v3?", a: "No. Creation Station runs on its own with its own licence. With ELI v3 installed, ELI v3 opens it in place of its own window and lends it its model, voices and hearing." },
+    { q: "What can my computer run?", a: "It places your machine in a tier, from processor only to workstation, and shows anything it cannot run greyed out with the reason. Films, music, effects, procedural images, editing, platform cards and the ready-made games run on any machine; writing posts, game design and the coding agent need a main language model." },
+    { q: "Does it post to my accounts?", a: "No. It writes the posts and plans them on a calendar you can export; it never posts for you and never reads your accounts." },
+    { q: "Where do my files go?", a: "Nowhere but your disk. Every output is recorded with the models that made it and their licences, in a tamper-evident ledger on your computer." },
+    { q: "Is it included in the Suite?", a: "Yes: the ELI v3 Suite (€49.99) is ELI v3 with ELI VR and Creation Station. On its own it is €19.99 for one computer, paid once." },
+  ],
   shots: [
     { src: "/images/creation/home.webp", w: W, h: H, alt: "Creation Station's home: what will you make today?", caption: "Home: tell ELI what you want, or start a film or an ad in the shape each platform shows best." },
     { src: "/images/creation/socials.webp", w: W, h: H, alt: "The Socials studio", caption: "Socials: posts for X, Threads, Bluesky, Instagram, TikTok, LinkedIn, Facebook and YouTube from one brief, each within its limit, in your brand's voice." },
