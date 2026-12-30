@@ -11,10 +11,14 @@ export type Shot = { src: string; alt: string; caption: string; w: number; h: nu
 export type Table = { headers: string[]; rows: string[][]; note?: string };
 /** A part of the product told in depth: what it is, how it works and what it gives you, beside a picture of it. */
 export type Section = { kicker?: string; title: string; body: string[]; points?: string[]; shot?: Shot };
+export const PRICE_LATER = "To be confirmed";
+/** A price as it is shown: "29.99" is €29.99, words stand as they are. */
+export const priceShown = (price: string) => (/^\d/.test(price) ? `€${price}` : price);
+
 export type ProductInfo = {
   kicker: string;
   name: string;
-  price: string;            // "29.99", or "" for free
+  price: string;            // "29.99", PRICE_LATER, or "" for free
   priceText?: string;       // in place of the price, for what is not sold on its own
   priceNote: string;
   tagline: string;
@@ -207,7 +211,7 @@ export function ProductPage({ p }: { p: ProductInfo }) {
           <h1 className="display text-[2.8rem] sm:text-[4rem]">{p.name}</h1>
           <p className="mt-6 text-xl text-[color:var(--fg)] max-w-3xl leading-relaxed">{p.tagline}</p>
           <p className="mt-6">
-            <span className="text-4xl font-extrabold tracking-tighter grad-cyan">{p.priceText ?? (p.price ? `€${p.price}` : "Free")}</span>
+            <span className="text-4xl font-extrabold tracking-tighter grad-cyan">{p.priceText ?? (p.price ? priceShown(p.price) : "Free")}</span>
             <span className="ml-3 text-sm text-[color:var(--mut)]">{p.priceNote}</span>
           </p>
           <div className="mt-9 flex flex-wrap gap-3">

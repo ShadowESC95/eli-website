@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { DOWNLOAD } from "../components/chrome";
 import { ProductPage, type ProductInfo } from "../components/product";
 
-/* Figures from ELI v3's api/server.py, docs/SERVER_AND_WEB_APP.md and clients/mobile/README.md at 3.0.186.
+/* Figures from ELI v3's api/server.py, docs/SERVER_AND_WEB_APP.md and clients/mobile/README.md at 3.0.201.
    Screenshots are the web app itself, served by ELI v3 from an empty profile with no model loaded. */
 
 export const metadata: Metadata = {
@@ -104,7 +104,7 @@ const p: ProductInfo = {
     ["Voice in a phone browser", "Browsers allow the microphone on a secure page; start the server with --https for spoken input from a phone."],
   ],
   status: [
-    "Part of ELI v3 3.0.186 and ELI v2 2.5.43. The web app ships in both; ELI v3 gets new work first.",
+    "Part of ELI v3 3.0.201 and ELI v2 2.5.56. The web app ships in both; ELI v3 gets new work first.",
   ],
   actions: [
     { label: "Get ELI v3", href: DOWNLOAD, primary: true },

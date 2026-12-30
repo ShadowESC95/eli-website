@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 import { DOWNLOAD, REPO } from "../components/chrome";
-import { ProductPage, type ProductInfo } from "../components/product";
+import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI v3's own documents (README, blueprints/installation.md, models/MODEL_LICENSES.md) and
-   its model catalogue (eli/core/model_download.py) as of 3.0.186. Screenshots are the program itself,
+   its model catalogue (eli/core/model_download.py) as of 3.0.201. Screenshots are the program itself,
    taken offscreen from the release's window with an empty profile. */
 
 export const metadata: Metadata = {
@@ -18,8 +18,8 @@ const W = 1480, H = 920;
 const p: ProductInfo = {
   kicker: "ELI v3 · the core · Windows · macOS · Linux",
   name: "ELI v3",
-  price: "29.99",
-  priceNote: "one computer · pay once · every 3.x update included · or €49.99 as the Suite with ELI VR and Creation Station",
+  price: PRICE_LATER, // "29.99"
+  priceNote: "one computer · pay once · every 3.x update included · or the Suite with ELI VR and Creation Station", // the Suite: €49.99
   tagline:
     "An assistant that sees your screen, hears you, speaks back, remembers, and does 242 different things on your behalf — entirely on hardware you own.",
   intro: [
@@ -104,11 +104,11 @@ const p: ProductInfo = {
   ],
   faq: [
     { q: "Does anything leave my computer?", a: "Not unless you ask for something online (a web search, the news, downloading a model). ELI is offline by default, enforced at the network socket, and it tells you when it goes online. No account, no telemetry." },
-    { q: "Will it run on my computer?", a: "On Windows 10 or 11, macOS on Apple silicon, or Linux x86-64. With no graphics card it runs on the processor; with one it uses NVIDIA, AMD or Intel cards, or Apple's Metal. The model chooser shows which models fit and where each would run." },
+    { q: "Will it run on my computer?", a: "On Windows 10 or 11, macOS on Apple silicon (14 or newer) or Intel (13.5 or newer), or Linux x86-64. With no graphics card it runs on the processor; with one it uses NVIDIA, AMD or Intel cards, or Apple's Metal. The model chooser shows which models fit and where each would run." },
     { q: "Can I use my own model?", a: "Yes: any GGUF chat model. The offered ones are a starting point; drop any .gguf into the models folder and the load plan sizes it to your hardware." },
     { q: "Windows refuses to run it. Why?", a: "ELI's Windows builds aren't code-signed yet. Where Windows' Smart App Control is on, it refuses unsigned programs; the installer warns you, and ELI says so when it opens. For ELI to run there, Smart App Control has to be off (Windows Security → App & browser control)." },
     { q: "macOS says it cannot verify ELI.", a: "ELI isn't notarized by Apple yet. Click Done, then open System Settings → Privacy & Security and click Open Anyway, once." },
-    { q: "What happens after the trial?", a: "Seven days free from first use, then a licence for €29.99 per computer, paid once, with every 3.x update included. The key is checked on your machine; nothing phones home." },
+    { q: "What happens after the trial?", a: "Seven days free from first use, then a licence for each computer, paid once, with every 3.x update included; its price is to be confirmed. The key is checked on your machine; nothing phones home." }, // €29.99
     { q: "Can I move it to a new computer?", a: "Yes. Deactivate it on the old one and activate your key on the new one; the seller frees the seat." },
     { q: "How is it different from ELI v2?", a: "ELI v2 is the free, open-source edition (AGPL-3.0). ELI v3 is the paid edition, where the new work lands first: the model chooser for every kind of computer, the measured load plan, the command parser that reads what you mean before any rule, bundles such as ELI VR and Creation Station, and support." },
   ],
@@ -139,7 +139,7 @@ const p: ProductInfo = {
   ],
   requirements: [
     ["Windows", "Windows 10 or 11, x64: installer, zip or portable. Windows on Arm: portable build."],
-    ["macOS", "Apple silicon: .dmg."],
+    ["macOS", "Apple chip (M1 or later): macOS 14 or newer. Intel: macOS 13.5 or newer, models run on the processor, no image generation. A .dmg for each."],
     ["Linux", "x86-64: AppImage (glibc 2.39 or newer: Ubuntu 24.04+, Debian 13+, Fedora 40+, Mint 22+), .deb, or the portable package with its own Python environment for older systems."],
     ["Processor", "Any 64-bit processor: the release carries llama.cpp's processor code for each level of x86 instructions and picks the one this processor runs."],
     ["Memory and disk", "Enough for the model you choose: the setup shows which models fit. The program is a 0.6–1.5 GB download; models are 2–77 GB."],
@@ -163,8 +163,8 @@ const p: ProductInfo = {
     },
   },
   status: [
-    "Current release: 3.0.186. Every release is built for Windows, macOS and Linux on GitHub's machines, and its installers are run there on each; day-to-day use is most tested on Linux x86-64 with NVIDIA.",
-    "Seven days free from first use; then €29.99 for one computer, every 3.x update included. The ELI v3 Suite (€49.99) adds ELI VR and ELI Creation Station.",
+    "Current release: 3.0.201. Every release is built for Windows, macOS and Linux on GitHub's machines, and its installers are run there on each; day-to-day use is most tested on Linux x86-64 with NVIDIA.",
+    "Seven days free from first use; then a licence for one computer, every 3.x update included; its price is to be confirmed. The ELI v3 Suite adds ELI VR and ELI Creation Station.", // €29.99, the Suite €49.99
   ],
   actions: [
     { label: "Try it free for 7 days", href: DOWNLOAD, primary: true },

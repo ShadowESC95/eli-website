@@ -3,30 +3,31 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
+import { PRICE_LATER, priceShown } from "./components/product";
 
 /* Every figure here is checked against ELI v3's README: 242 capabilities across 17 areas,
    five reasoning modes, 36 Kokoro voices (American and British English, Mandarin) on any CPU and
    Qwen3-TTS in ten languages on a GPU. Its releases ship a Windows installer and portable builds
-   (x64 and Arm), an Apple-silicon .dmg, and a Linux AppImage, .deb and portable build. Prices are
-   eli-licensing's catalogue (euro, VAT included, one computer each). */
+   (x64 and Arm), a .dmg for Apple chips and one for Intel Macs, and a Linux AppImage, .deb and portable build. Prices are
+   unset for now; the ones to put back stand beside each as a comment. */
 
 /* Fill in each `checkout` with its Stripe Payment Link (eli-licensing offerings) and its button
    becomes Buy; until then it offers the free trial. */
 const PLANS: { id: string; name: string; price: string; blurb: string; covers: string; checkout: string;
   featured?: boolean }[] = [
-  { id: "eli-personal", name: "ELI v3", price: "29.99", checkout: "",
+  { id: "eli-personal", name: "ELI v3", price: PRICE_LATER, /* "29.99" */ checkout: "",
     blurb: "The assistant itself: voice, vision, memory, 242 capabilities.",
     covers: "Every ELI v3 (3.x) update included" },
-  { id: "eli-suite", name: "ELI v3 Suite", price: "49.99", checkout: "", featured: true,
-    blurb: "ELI v3 with ELI VR and ELI Creation Station. Save €9.98 on buying each. ELI Legal is sold on its own.",
+  { id: "eli-suite", name: "ELI v3 Suite", price: PRICE_LATER, /* "49.99" */ checkout: "", featured: true,
+    blurb: "ELI v3 with ELI VR and ELI Creation Station. ELI Legal is sold on its own.", /* "Save €9.98 on buying each." */
     covers: "ELI v3 3.x, and ELI VR and ELI Creation Station through 1.x" },
-  { id: "legal-personal", name: "ELI Legal", price: "79.99", checkout: "",
+  { id: "legal-personal", name: "ELI Legal", price: PRICE_LATER, /* "79.99" */ checkout: "",
     blurb: "Governed legal case preparation for legal professionals, courts and tribunals: a high-risk AI system under the EU AI Act.",
     covers: "Updates through version 1.x included" },
-  { id: "vr-personal", name: "ELI VR", price: "9.99", checkout: "",
+  { id: "vr-personal", name: "ELI VR", price: PRICE_LATER, /* "9.99" */ checkout: "",
     blurb: "ELI's rooms as places to stand in, in a headset or on a monitor.",
     covers: "Updates through version 1.x included" },
-  { id: "creation-personal", name: "ELI Creation Station", price: "19.99", checkout: "",
+  { id: "creation-personal", name: "ELI Creation Station", price: PRICE_LATER, /* "19.99" */ checkout: "",
     blurb: "Posts, images, films and ads with sound, voices and music, games and code, made with ELI beside you.",
     covers: "Updates through version 1.x included" },
 ];
@@ -208,14 +209,15 @@ function What() {
   );
 }
 
+const PRICE_TAG = "Price to be confirmed";
 const PRODUCTS: { name: string; href: string; price: string; kind: string; img: string; tagline: string }[] = [
-  { name: "ELI v3", href: "/eli-v3/", price: "€29.99", kind: "The core", img: "/images/v3/model-chooser.webp",
+  { name: "ELI v3", href: "/eli-v3/", price: PRICE_TAG, /* "€29.99" */ kind: "The core", img: "/images/v3/model-chooser.webp",
     tagline: "The assistant itself: voice, vision, memory and 242 capabilities, any local model sized to your hardware." },
-  { name: "ELI VR", href: "/eli-vr/", price: "€9.99", kind: "Add-on", img: "/images/vr/core-room.webp",
+  { name: "ELI VR", href: "/eli-vr/", price: PRICE_TAG, /* "€9.99" */ kind: "Add-on", img: "/images/vr/core-room.webp",
     tagline: "ELI's rooms as places to stand in, in a PC VR headset or on a monitor; ELI in the room when ELI v3 runs beside it." },
-  { name: "ELI Creation Station", href: "/creation-station/", price: "€19.99", kind: "Add-on", img: "/images/creation/home.webp",
+  { name: "ELI Creation Station", href: "/creation-station/", price: PRICE_TAG, /* "€19.99" */ kind: "Add-on", img: "/images/creation/home.webp",
     tagline: "Posts for eight platforms, films and ads with sound, music, editing and games, made on your own computer." },
-  { name: "ELI Legal", href: "/eli-legal/", price: "€79.99", kind: "Sold on its own", img: "/images/legal/workflow.webp",
+  { name: "ELI Legal", href: "/eli-legal/", price: PRICE_TAG, /* "€79.99" */ kind: "Sold on its own", img: "/images/legal/workflow.webp",
     tagline: "Governed legal case preparation for a named human to review. High-risk AI under the EU AI Act; conformity assessment not yet complete." },
   { name: "ELI v2", href: "/eli-v2/", price: "Free", kind: "Open source", img: "/images/v2/chat.webp",
     tagline: "The earlier generation of ELI, free and open source (AGPL-3.0): local, private, any GGUF model." },
@@ -263,10 +265,10 @@ function Pricing() {
     <div key={p.id} className={`card p-7 ${big ? "sm:p-9" : ""} flex flex-col ${p.featured ? "border-[color:var(--accent)] shadow-[var(--glow)]" : ""}`}>
       <div className="flex items-center gap-3">
         <h3 className={`${big ? "text-2xl" : "text-lg"} font-semibold tracking-tight`}>{p.name}</h3>
-        {p.featured && <span className="chip !text-[10px] !px-2 !py-0.5">Best value</span>}
+        {p.featured && <span className="chip !text-[10px] !px-2 !py-0.5">Three in one{/* Best value */}</span>}
       </div>
       <p className="mt-4">
-        <span className={`${big ? "text-5xl" : "text-4xl"} font-extrabold tracking-tighter grad-cyan`}>€{p.price}</span>
+        <span className={`${p.price === PRICE_LATER ? "text-3xl" : big ? "text-5xl" : "text-4xl"} font-extrabold tracking-tighter grad-cyan`}>{priceShown(p.price)}</span>
         <span className="ml-2 text-sm text-[color:var(--mut)]">one computer · pay once</span>
       </p>
       <p className="mt-4 text-[color:var(--fg-dim)] leading-relaxed text-[.95rem] flex-1">{p.blurb}</p>
@@ -302,7 +304,7 @@ function Pricing() {
           {addons.map((p) => card(p, false))}
         </div>
         <p className="mt-10 text-sm text-[color:var(--mut)] leading-relaxed max-w-3xl">
-          Prices in euro, VAT included.
+          Prices are to be confirmed.{/* Prices in euro, VAT included. */}
           {PLANS.every((p) => !p.checkout) && " Online checkout opens shortly; until then, every product runs free for seven days."}
           {" "}Three or more computers are priced separately: pricing for teams is coming soon.
           {" "}Buying is under the <Link href="/terms/" className="text-[color:var(--accent)] hover:underline">Terms of Sale</Link>;
@@ -457,7 +459,7 @@ function Marketplace() {
 
 function Specs() {
   const rows: [string, string][] = [
-    ["Platforms", "Windows (installer or portable, x64 and Arm), macOS (Apple silicon), Linux (AppImage, .deb, portable)"],
+    ["Platforms", "Windows (installer or portable, x64 and Arm), macOS (Apple silicon or Intel), Linux (AppImage, .deb, portable)"],
     ["Models", "Open chat, vision and memory models offered for your hardware at first launch, fast, normal or large, each shown with where it runs on your computer, or any local GGUF; ELI sizes it to the hardware it finds"],
     ["Acceleration", "NVIDIA (CUDA), AMD (Vulkan or ROCm), Intel Arc (Vulkan), Apple Metal, or CPU only"],
     ["Fine-tuning", "LoRA / QLoRA with 4-bit quantisation, on your own GPU"],

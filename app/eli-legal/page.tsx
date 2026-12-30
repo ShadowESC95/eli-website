@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { DOWNLOAD } from "../components/chrome";
-import { ProductPage, type ProductInfo } from "../components/product";
+import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI Legal's README, docs/5_legal_and_compliance/02_eu_ai_act.md, docs/6_manuals and its
    licence's Product Schedule at 0.8.24. Screenshots are the program itself, taken offscreen with an empty
@@ -18,7 +18,7 @@ const W = 1480, H = 920;
 const p: ProductInfo = {
   kicker: "Sold on its own · ELI Legal 0.8.24 · Windows · macOS · Linux",
   name: "ELI Legal",
-  price: "79.99",
+  price: PRICE_LATER, // "79.99"
   priceNote: "pay once · updates through 1.x included",
   tagline:
     "It takes the papers in a dispute, establishes what is said and by whom, finds and checks the law, and assembles a source-linked analysis for a named human to review. It stops before the decision.",
@@ -62,7 +62,7 @@ const p: ProductInfo = {
     { q: "Where does it run?", a: "Entirely on your organisation's own machines: as a desktop application, as a browser application served from that machine, and as a command line." },
     { q: "Who is it for?", a: "Judges, tribunal members, arbitrators and their secretaries; mediators and conciliators; solicitors, barristers, in-house counsel and paralegals; and the governance officers who oversee them." },
     { q: "What if a document can't be read?", a: "It is reported, and the run holds until a named person deals with it. Every page is accounted for." },
-    { q: "Is it part of the ELI v3 Suite?", a: "No. ELI Legal is sold on its own, €79.99, paid once, with updates through 1.x." },
+    { q: "Is it part of the ELI v3 Suite?", a: "No. ELI Legal is sold on its own, paid once, with updates through 1.x; its price is to be confirmed." }, // €79.99
   ],
   shots: [
     { src: "/images/legal/walkthrough.webp", w: W, h: H, alt: "Start a new case: a guided walkthrough", caption: "A case in eleven parts, in order: who the work is for, the case, the parties and questions, the team and reviewer, the sources, the papers, the run, the holds, review, release." },

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 import { DOWNLOAD } from "../components/chrome";
-import { ProductPage, type ProductInfo } from "../components/product";
+import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI VR's README, docs/INSTALL.md, docs/ELI_INTEGRATION.md and docs/PLATFORM_SUPPORT.md at
-   0.9.28. Pictures are renders from ELI VR's own documentation (docs/images). */
+   0.9.29. Pictures are renders from ELI VR's own documentation (docs/images). */
 
 export const metadata: Metadata = {
   title: "ELI VR — ELI's rooms, in a headset or on a monitor",
@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 };
 
 const p: ProductInfo = {
-  kicker: "Add-on · ELI VR 0.9.28 · Linux · Windows · macOS (monitor)",
+  kicker: "Add-on · ELI VR 0.9.29 · Linux · Windows · macOS (monitor)",
   name: "ELI VR",
-  price: "9.99",
-  priceNote: "one computer · pay once · updates through 1.x · included in the €49.99 ELI v3 Suite",
+  price: PRICE_LATER, // "9.99"
+  priceNote: "one computer · pay once · updates through 1.x · included in the ELI v3 Suite", // the Suite: €49.99
   tagline: "A spatial workspace you stand inside: fifteen animated places, your real desktop on a curved screen, and — with ELI v3 running — ELI in the room with you.",
   intro: [
     "Built on Godot and OpenXR. It runs in a PC VR headset, and when there is no headset it opens as an ordinary 3D window on a monitor. It runs without ELI; with ELI v3 on the same computer, ELI is in the rooms as a body of light you can talk to, that builds from what you say, sets up small games, and shows its real memories, goals and beliefs as things you can pick up.",
@@ -116,7 +116,7 @@ const p: ProductInfo = {
     },
   },
   status: [
-    "Version 0.9.28, an early build: it has been run in a headset on Linux with Monado and an Oculus Rift CV1, and on a monitor on Linux. The Windows and macOS builds are built in CI and not yet run on real hardware; Valve Index, HTC Vive and Windows Mixed Reality controllers are mapped but untested.",
+    "Version 0.9.29, an early build: it has been run in a headset on Linux with Monado and an Oculus Rift CV1, and on a monitor on Linux. The Windows and macOS builds are built in CI and not yet run on real hardware; Valve Index, HTC Vive and Windows Mixed Reality controllers are mapped but untested.",
     "The builds are not code-signed: Windows and macOS warn on first launch.",
   ],
   actions: [

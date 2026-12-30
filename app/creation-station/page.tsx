@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { DOWNLOAD } from "../components/chrome";
-import { ProductPage, type ProductInfo } from "../components/product";
+import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI Creation Station's README, docs/HARDWARE.md, docs/MODELS.md and its engines at 0.3.4.
    Screenshots are the program itself, taken offscreen with an empty profile and no model. */
@@ -17,8 +17,8 @@ const W = 1480, H = 920;
 const p: ProductInfo = {
   kicker: "Add-on · ELI Creation Station 0.3.4 · Windows · macOS · Linux",
   name: "ELI Creation Station",
-  price: "19.99",
-  priceNote: "one computer · pay once · updates through 1.x · included in the €49.99 ELI v3 Suite",
+  price: PRICE_LATER, // "19.99"
+  priceNote: "one computer · pay once · updates through 1.x · included in the ELI v3 Suite", // the Suite: €49.99
   tagline: "A desktop studio on your own machine: posts for every platform, films and ads with sound, music, games and code, with ELI beside you on the project.",
   intro: [
     "It runs on its own with its own licence, or ELI v3 opens it in place of its own window and lends it ELI v3's model, voices and hearing. One main language model stays loaded; heavier specialists load only for the job that needs them.",
@@ -65,7 +65,7 @@ const p: ProductInfo = {
     { q: "What can my computer run?", a: "It places your machine in a tier, from processor only to workstation, and shows anything it cannot run greyed out with the reason. Films, music, effects, procedural images, editing, platform cards and the ready-made games run on any machine; writing posts, game design and the coding agent need a main language model." },
     { q: "Does it post to my accounts?", a: "No. It writes the posts and plans them on a calendar you can export; it never posts for you and never reads your accounts." },
     { q: "Where do my files go?", a: "Nowhere but your disk. Every output is recorded with the models that made it and their licences, in a tamper-evident ledger on your computer." },
-    { q: "Is it included in the Suite?", a: "Yes: the ELI v3 Suite (€49.99) is ELI v3 with ELI VR and Creation Station. On its own it is €19.99 for one computer, paid once." },
+    { q: "Is it included in the Suite?", a: "Yes: the ELI v3 Suite is ELI v3 with ELI VR and Creation Station. On its own it is for one computer, paid once; prices are to be confirmed." }, // Suite €49.99, on its own €19.99
   ],
   shots: [
     { src: "/images/creation/home.webp", w: W, h: H, alt: "Creation Station's home: what will you make today?", caption: "Home: tell ELI what you want, or start a film or an ad in the shape each platform shows best." },
