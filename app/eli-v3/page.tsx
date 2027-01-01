@@ -10,7 +10,7 @@ import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/produc
 export const metadata: Metadata = {
   title: "ELI v3 — the local AI assistant",
   description:
-    "ELI v3 runs on your own computer: voice, vision, memory and 246 capabilities, any local GGUF model sized to your hardware, offline by default. Windows, macOS, Linux.",
+    "ELI v3 runs on your own computer: voice, vision, memory and 248 capabilities, any local GGUF model sized to your hardware, offline by default. Windows, macOS, Linux.",
 };
 
 const W = 1480, H = 920;
@@ -21,13 +21,13 @@ const p: ProductInfo = {
   price: PRICE_LATER, // "29.99"
   priceNote: "one computer · pay once · every 3.x update included · or the Suite with ELI VR and Creation Station", // the Suite: €49.99
   tagline:
-    "An assistant that sees your screen, hears you, speaks back, remembers, and does 246 different things on your behalf — entirely on hardware you own.",
+    "An assistant that sees your screen, hears you, speaks back, remembers, and does 248 different things on your behalf — entirely on hardware you own.",
   intro: [
     "ELI is a whole pipeline, not a chat box: every turn is understood, the memory relevant to it is gathered, an action is chosen, and the result is checked against the evidence before it reaches you. Specialist agents run beside the model; grounding guards stop it claiming an action it never took.",
     "It is model-agnostic. Point it at any GGUF model, or let the setup offer one: open models for your hardware, from a computer with no graphics card of its own to a workstation, each tier's offered as fast, normal and large, each shown with where it would run on your computer and one recommended — and a vision model and the memory embedder chosen the same way. A mixture-of-experts model runs on a small graphics card with its experts in RAM — a 35B-A3B model on one 8 GB card.",
   ],
   stats: [
-    { value: "246", label: "capabilities behind one typed or spoken interface" },
+    { value: "248", label: "capabilities behind one typed or spoken interface" },
     { value: "22", label: "open chat models offered for your hardware, with 7 vision models and 5 memory embedders" },
     { value: "15", label: "specialist agents working beside the model on every turn" },
     { value: "0", label: "accounts, subscriptions or uploads: offline by default, enforced at the socket" },
@@ -130,7 +130,7 @@ const p: ProductInfo = {
     { title: "Voice", body: "Local speech recognition and synthesis: 36 voices in American and British English and Mandarin on any processor, and on a graphics card with room for it a more human voice in ten languages that can clone yours from a recording. A wake word you train." },
     { title: "Vision and gaze", body: "A local vision model reads documents, interfaces and anything on the screen, with OCR and an ambient mode. Eye tracking lets a spoken “click that” act where you are looking." },
     { title: "Memory", body: "A vector index, full-text search, a knowledge graph and working memory keep a living picture of you; “what did we talk about last week” is answered from the record." },
-    { title: "246 capabilities", body: "Apps and windows, media, files, code, the web when you allow it, its own calendar and reminders, scheduled work overnight. If an app is missing it offers to install it." },
+    { title: "248 capabilities", body: "Apps and windows, media, files, code, the web when you allow it, its own calendar and reminders, scheduled work overnight. If an app is missing it offers to install it." },
     { title: "Reasoning", body: "Five modes, Quick to Expert, chosen by how deep the question is; when the evidence is weak it gathers again before answering." },
     { title: "Any model, sized for you", body: "Any GGUF model; ELI plans GPU layers, context and batch from the machine it finds, splits across several cards, and keeps a mixture of experts' experts in RAM when the card cannot hold them." },
     { title: "Plugins and MCP", body: "Community tools in a click, or any MCP server — each scanned, contained, and granted only the categories you allow." },

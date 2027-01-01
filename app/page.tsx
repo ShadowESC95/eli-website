@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { DOWNLOAD, Footer, MARKETPLACE, Nav, REPO } from "./components/chrome";
 import { PRICE_LATER, priceShown } from "./components/product";
 
-/* Every figure here is checked against ELI v3's README: 246 capabilities across 18 areas,
+/* Every figure here is checked against ELI v3's README: 248 capabilities across 18 areas,
    five reasoning modes, 36 Kokoro voices (American and British English, Mandarin) on any CPU and
    Qwen3-TTS in ten languages on a GPU. Its releases ship a Windows installer and portable builds
    (x64 and Arm), a .dmg for Apple chips and one for Intel Macs, and a Linux AppImage, .deb and portable build. Prices are
@@ -16,7 +16,7 @@ import { PRICE_LATER, priceShown } from "./components/product";
 const PLANS: { id: string; name: string; price: string; blurb: string; covers: string; checkout: string;
   featured?: boolean }[] = [
   { id: "eli-personal", name: "ELI v3", price: PRICE_LATER, /* "29.99" */ checkout: "",
-    blurb: "The assistant itself: voice, vision, memory, 246 capabilities.",
+    blurb: "The assistant itself: voice, vision, memory, 248 capabilities.",
     covers: "Every ELI v3 (3.x) update included" },
   { id: "eli-suite", name: "ELI v3 Suite", price: PRICE_LATER, /* "49.99" */ checkout: "", featured: true,
     blurb: "ELI v3 with ELI VR and ELI Creation Station. ELI Legal is sold on its own.", /* "Save €9.98 on buying each." */
@@ -75,7 +75,7 @@ function Hero() {
             </h1>
             <p className="mt-8 text-lg text-[color:var(--fg-dim)] max-w-xl leading-relaxed">
               ELI sees your screen, hears you, speaks back, remembers what you told
-              it weeks ago, and does 246 different things on your behalf &mdash;
+              it weeks ago, and does 248 different things on your behalf &mdash;
               running entirely on hardware you own. No account. No subscription.
               No telemetry.
             </p>
@@ -91,7 +91,7 @@ function Hero() {
 
         <dl className="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8">
           {[
-            ["246", "capabilities · 18 areas"],
+            ["248", "capabilities · 18 areas"],
             ["5", "reasoning modes · quick to expert"],
             ["0", "accounts · telemetry · cloud"],
             ["7", "days free · then pay once"],
@@ -180,7 +180,7 @@ function What() {
             every turn. Active projects stay current while abandoned ones fade, and
             &ldquo;what did we talk about last week&rdquo; is answered from the record.
           </Cell>
-          <Cell kicker="Action" title="246 things it can actually do" span="lg:col-span-2">
+          <Cell kicker="Action" title="248 things it can actually do" span="lg:col-span-2">
             Open and drive applications and windows, control media, manage files,
             write and debug code, search the web when you allow it, keep its own
             calendar and reminders, and run scheduled work overnight. If an app is
@@ -212,7 +212,7 @@ function What() {
 const PRICE_TAG = "Price to be confirmed";
 const PRODUCTS: { name: string; href: string; price: string; kind: string; img: string; tagline: string }[] = [
   { name: "ELI v3", href: "/eli-v3/", price: PRICE_TAG, /* "€29.99" */ kind: "The core", img: "/images/v3/model-chooser.webp",
-    tagline: "The assistant itself: voice, vision, memory and 246 capabilities, any local model sized to your hardware." },
+    tagline: "The assistant itself: voice, vision, memory and 248 capabilities, any local model sized to your hardware." },
   { name: "ELI VR", href: "/eli-vr/", price: PRICE_TAG, /* "€9.99" */ kind: "Add-on", img: "/images/vr/core-room.webp",
     tagline: "ELI's rooms as places to stand in, in a PC VR headset or on a monitor; ELI in the room when ELI v3 runs beside it." },
   { name: "ELI Creation Station", href: "/creation-station/", price: PRICE_TAG, /* "€19.99" */ kind: "Add-on", img: "/images/creation/home.webp",
@@ -363,7 +363,7 @@ function How() {
               run in parallel where they help.
             </Step>
             <Step n="04" title="Act">
-              One of 246 capabilities runs &mdash; opening an app, editing a file,
+              One of 248 capabilities runs &mdash; opening an app, editing a file,
               calling an MCP tool, scheduling work for tonight.
             </Step>
             <Step n="05" title="Verify">
