@@ -8,7 +8,7 @@ import { Footer, Nav } from "./chrome";
 export const SELLER = {
   name: "Jason Fitzgibbon Bridgeman",
   kind: "a sole trader in Ireland",
-  email: "clearbuild.ai@proton.me",
+  email: "clearbuild.tech@proton.me",
   address: "", // postal (geographic) address: to be added before sales open
   vat: "", // VAT number, if registered
 };

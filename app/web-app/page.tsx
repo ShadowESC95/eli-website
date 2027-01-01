@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { DOWNLOAD } from "../components/chrome";
 import { ProductPage, type ProductInfo } from "../components/product";
 
-/* Figures from ELI v3's api/server.py, docs/SERVER_AND_WEB_APP.md and clients/mobile/README.md at 3.0.201.
+/* Figures from ELI v3's api/server.py, docs/SERVER_AND_WEB_APP.md and clients/mobile/README.md at 3.0.203.
    Screenshots are the web app itself, served by ELI v3 from an empty profile with no model loaded. */
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ const p: ProductInfo = {
         "Replies stream in as they are written, with markdown and code, several conversations, stop and regenerate. Tap the microphone to speak: your phone's audio is transcribed by ELI's own Whisper model on your computer, and with “Speak replies” ticked the answer comes back in ELI's own voice. Nothing passes through a cloud service.",
         "The Commands tab lists every one of ELI's actions with example phrases, searchable; tap a phrase to drop it into the chat.",
       ],
-      shot: { src: "/images/web/commands.webp", w: W, h: H, alt: "The Commands tab", caption: "Commands: all 220 documented actions, by area, with example phrases." } },
+      shot: { src: "/images/web/commands.webp", w: W, h: H, alt: "The Commands tab", caption: "Commands: the documented actions, by area, with example phrases." } },
     { kicker: "Home", title: "A smart-home server of its own.",
       body: [
         "ELI keeps its own device registry and talks to devices directly over MQTT, the open standard of ESPHome, Tasmota and Zigbee2MQTT: no Home Assistant needed, no vendor cloud. It finds brokers and devices on your network, groups them into rooms, and runs scenes and automations triggered by a time, sunrise or sunset worked out from your location on the computer itself, or a device turning on or off.",
@@ -104,7 +104,7 @@ const p: ProductInfo = {
     ["Voice in a phone browser", "Browsers allow the microphone on a secure page; start the server with --https for spoken input from a phone."],
   ],
   status: [
-    "Part of ELI v3 3.0.201 and ELI v2 2.5.56. The web app ships in both; ELI v3 gets new work first.",
+    "Part of ELI v3 3.0.203 and ELI v2 2.5.58. The web app ships in both; ELI v3 gets new work first.",
   ],
   actions: [
     { label: "Get ELI v3", href: DOWNLOAD, primary: true },

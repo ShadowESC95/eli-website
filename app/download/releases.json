@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:39:24.690Z",
+ "generated": "2027-01-01T17:06:58.550Z",
  "products": [
   {
    "id": "eli-v3",
@@ -9,6 +9,362 @@
    "recommended": true,
    "tagline": "The assistant: voice, vision, memory, tools and agents, running entirely on your computer.",
    "versions": [
+    {
+     "version": "3.0.203",
+     "tag": "v3.0.203",
+     "date": "2027-01-01",
+     "notes": "# ELI v3 3.0.203\n\n**Starting ELI is two clear steps.** First the models: the ones on your computer and the ones you can download, each with its size and whether it fits. Then, in plain words, how the model you chose will use your graphics card and memory. The same page is in Settings ▸ Models. Chat models you download go into `models/chat`, voices and the others into folders of their own. Models you already have are still found where they are.\n\n**Settings are tidier.** Technical numbers are folded away, ELI's voice, the microphone and the wake word are on one page, and every page opens at its top. They used to open in the middle.\n\n**A Coding page to work in with ELI.** Your code is on the left, ELI beside it. Ask about the code, or have it changed while you watch, and put your own version back if you do not like it. Run it shut in, or have the coding agent plan, write, run and correct something new while you follow every step.\n\n**ELI proposes by itself.** Habits come from what you ask for at the same time of day or at every start, and from the goals and interests ELI knows of. It makes one suggestion at a time, and waits longer after each no. **Waiting for you** lists everything that needs your yes or no. Until now no habit was ever proposed.\n\n**Memory reaches small models better.** In a test with 300 look-alike facts, a 3.8B model went from 2 to 24 right answers of 30, and a 27B model from 10 to 12 of 12. \"A summary for each day over the past 2-3 weeks\" is now told from the record of those days.\n\n**Also new**\n- Audit can be searched, says in plain words how each thing ended, and shows how the last answer was made. Memory is a page of its own.\n- Reply lengths follow the model's real size, and you can choose the size and every share yourself.\n\n**Fixed**\n- What you said about ELI's replies was thrown away when ELI closed, so it learned nothing from it in 3.0.200 to 3.0.202. It is kept now.\n- Your own reply length and reasoning numbers were overwritten each time a model loaded.\n- With Think on, a reply whose thinking used all its room was lost. The answer now always has its share.\n- True sentences were cut out of ELI's replies as false claims.\n- After a typing slip only the first of several commands ran. \"The ORBIT folder on the Desktop\" was read as the screen.\n- A question first misread as a command was answered without its memories.\n- Audit could say an untouched record had been changed.\n- Text in Eli's World could not be read, and its map was cut off.\n- The start-up window's warnings for a missing model and for Ollama being off never appeared.\n- Nightly training with any model but ELI's own Phi-3 trained the Phi-3 all the same.\n- On a Mac, code ELI wrote could not be run when ELI was kept in your home folder.\n- Leaving the start-up window could bring back load settings you had only tried there.\n- With Full Control on, a small program ELI writes for itself can no longer run the shell, erase memories or install plugins by itself.\n- A model you set up for training yourself is now reported, trained and checked like ELI's own.\n\nThe Experimental tab is gone.\n\n**Not proven yet:** no real AMD or Intel graphics card has been tried, nor an NVIDIA card beside one of another maker. The Mac apps were opened on GitHub's Macs, not on a person's. There is no ready-made app for ARM Linux or for Windows on ARM; on ARM Linux, install from source.\n\n---\n\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v3.0/compare/v3.0.202...v3.0.203\n\n# ELI v3 3.0.203\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs (CUDA and Vulkan, Linux and Windows) of\nthis build's llama.cpp are on the `gpu-packs` pre-release; ELI installs the one for\nthe machine's GPU.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nThird-party source: any package under the GPL the builds carry (THIRD_PARTY_NOTICES.md\nnames them; SOURCES.md says when there is none). Their exact\nsource, at the versions these builds carry, is attached here as\n`ELI_v3-3.0.203-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n",
+     "files": [
+      {
+       "name": "ELI_v3-3.0.203-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-macos-arm64.dmg",
+       "size": 1088273640,
+       "sha256": "ec0ff67831c653eb7d84eb5b74a68a08880cbadd7c35af821fdc29ffc7180bcf",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v3-3.0.203-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-x86_64.AppImage",
+       "size": 1186339320,
+       "sha256": "d479f58d8cfb5df24109bf5a5492694f8bd080d4c48ef3cc4cffa5b452614047",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI-Setup-3.0.203.exe",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI-Setup-3.0.203.exe",
+       "size": 950275669,
+       "sha256": "91fba3d08420347dfc87aa24b2fd6cf81d63519909a76d3b2a9a866e8b19ddc3",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v3-3.0.203-macos-intel.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-macos-intel.dmg",
+       "size": 944240571,
+       "sha256": "3441b55cf68dab1fd698db01a34d32dc1d7c90f42d6bbf146eac06c6995bbec5",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v3-3.0.203-windows-x64.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-windows-x64.zip",
+       "size": 1111050418,
+       "sha256": "0db2ff538d791d8a6ec36bf849fe13edff2b240c3d5b3021e5a63fcacfecd7a8",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "zip",
+       "label": "Zip",
+       "rank": 1
+      },
+      {
+       "name": "eli-v3_3.0.203_amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/eli-v3_3.0.203_amd64.deb",
+       "size": 250978992,
+       "sha256": "9c169fef5c2689fb4b674ee6ec583d26a8659f6d10f3d7bb2ac5d699ea329c9a",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v3-3.0.203-windows-portable-full.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-windows-portable-full.zip",
+       "size": 1607288939,
+       "sha256": "88be6f68890d99bb410d52f6e161a2e88163976fd077494f7a815fec9911d92b",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable, everything included",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v3.0-3.0.203-linux-portable.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3.0-3.0.203-linux-portable.tar.gz",
+       "size": 685645473,
+       "sha256": "fb6d720d7b1ac10a7b7252b94aa2369854c698a042bf25e6439dc66608757819",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v3-3.0.203-windows-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-windows-portable.zip",
+       "size": 613364477,
+       "sha256": "8c2965324ca300fa805165be90a4582b9ba4c9598ddcab03acebd7d04850caef",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable",
+       "rank": 4
+      },
+      {
+       "name": "ELI_v3-3.0.203-windows-arm64-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-windows-arm64-portable.zip",
+       "size": 613390262,
+       "sha256": "9a6a672884007cf334b72c2b2487da3a306264517d239026819ccffc7c721aae",
+       "os": "windows",
+       "arch": "arm64",
+       "kind": "portable",
+       "label": "Portable (ARM64)",
+       "rank": 5
+      },
+      {
+       "name": "eli_v3-3.0.203-py3-none-any.whl",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/eli_v3-3.0.203-py3-none-any.whl",
+       "size": 4918670,
+       "sha256": "71b4b54f8b0935ab14cef654601bb9adb7418a15b43593e43250d08a87a4a79f",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python wheel",
+       "rank": 70
+      },
+      {
+       "name": "ELI_v3-3.0.203-wheelhouse-arm64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-wheelhouse-arm64.tar.gz",
+       "size": 403464979,
+       "sha256": "811e81a18df1a39cecc5ff24a12ef06fe07a1066a3456a3d3d20b703bc402c8c",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse (ARM64)",
+       "rank": 71
+      },
+      {
+       "name": "ELI_v3-3.0.203-wheelhouse.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-wheelhouse.tar.gz",
+       "size": 993341403,
+       "sha256": "ef4a534a9f81ef4772bd04d924975be53b79951cdad4a95fe4d91aa27fe77c31",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse",
+       "rank": 71
+      },
+      {
+       "name": "eli_v3-3.0.203.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/eli_v3-3.0.203.tar.gz",
+       "size": 6864959,
+       "sha256": "21e25e40a694b335ed95fba81c151db9f5a464f95a8b693e56fc09ee6f3fe759",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python source distribution",
+       "rank": 72
+      },
+      {
+       "name": "ELI_v3-3.0.203-gpl-sources.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/ELI_v3-3.0.203-gpl-sources.tar.gz",
+       "size": 3485,
+       "sha256": "6396d16f58453e517a28670880ab37d4873e5fe49c3c80c6040ddd42fd242b9f",
+       "os": "any",
+       "kind": "source",
+       "label": "GPL sources",
+       "rank": 80
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.203/SHA256SUMS.txt",
+       "size": 1730,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      }
+     ]
+    },
+    {
+     "version": "3.0.202",
+     "tag": "v3.0.202",
+     "date": "2026-12-31",
+     "notes": "# ELI v3 3.0.202\n\n**One engine for every kind of computer.** ELI's engine now carries a version of itself for every level of processor, so a PC without AVX2 can use its graphics card too. AMD and Intel cards, built-in graphics and Intel Macs run through Vulkan, Macs with an Apple chip through Metal, NVIDIA cards through CUDA, and an NVIDIA card works together with one from another maker. ELI tests each card against the processor on your own computer before it trusts it. A card that gets it wrong is left out, and ELI says so.\n\n**A map of ELI's own code and of your computer.** Ask what is in your computer, which programs are installed or what changed in ELI's code, and the answer comes from a map that is kept up to date on your computer. On a shared computer only the owner is told what is installed.\n\n**Fixed**\n- **Run** and **Dismiss** never came up when ELI had commands waiting. They do now, and \"run\" does all of them, not only the first.\n- With Full Control on, commands that only read something still waited for a yes. They run by themselves now.\n- ELI could describe a command's result after reading only the start of it. It now reads what the command printed before it says what that shows.\n- ELI asked Ollama for an answer every 30 seconds although its switch was off, and filled the log with errors. It looks once when the window opens, then only when you use the switch or its list.\n- The first conversation asked everyone the same ready-made questions. With a model on a graphics card, ELI asks its own again.\n- On a shared computer, ELI's replies to other people could be built from the owner's failure notes and log lines. They no longer are.\n- On a Mac with ELI installed from source in the home folder, no code it wrote could run and no MCP server started. The same happened on Linux when the home folder is a link, as on Fedora's image-based systems. Both work now.\n- An install from source uses one installer for the engine where it had three, and builds it on your computer when no ready-made one fits.\n\nThe address to write to is now clearbuild.tech@proton.me.\n\n**Not proven yet:** no real AMD or Intel graphics card has been tried, nor an NVIDIA card beside one of another maker. The Mac apps were opened on GitHub's Macs, not on a person's. There is no ready-made app for ARM Linux or for Windows on ARM; on ARM Linux, install from source.\n\n---\n\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v3.0/compare/v3.0.201...v3.0.202\n\n# ELI v3 3.0.202\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs (CUDA and Vulkan, Linux and Windows) of\nthis build's llama.cpp are on the `gpu-packs` pre-release; ELI installs the one for\nthe machine's GPU.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nThird-party source: any package under the GPL the builds carry (THIRD_PARTY_NOTICES.md\nnames them; SOURCES.md says when there is none). Their exact\nsource, at the versions these builds carry, is attached here as\n`ELI_v3-3.0.202-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n",
+     "files": [
+      {
+       "name": "ELI_v3-3.0.202-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-macos-arm64.dmg",
+       "size": 1093408256,
+       "sha256": "478c6b4e15f183485942c74ca732a3a30fc7e2fcb6fed477744657b5005324be",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v3-3.0.202-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-x86_64.AppImage",
+       "size": 1189923320,
+       "sha256": "a64be97cee7d3f756e9673dddd990eef3eaf3b7cd67d625afeb7de03a35993eb",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI-Setup-3.0.202.exe",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI-Setup-3.0.202.exe",
+       "size": 953269151,
+       "sha256": "df828056c230fc707c0db6fe0a9d9e78e308d4198f9e42674c1b62ca7d9c2062",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v3-3.0.202-macos-intel.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-macos-intel.dmg",
+       "size": 951011629,
+       "sha256": "f00b557fa6765caf4374e21e0b863cc856074cc1c1f50ab288e11a24ad243b0d",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v3-3.0.202-windows-x64.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-windows-x64.zip",
+       "size": 1114631280,
+       "sha256": "65b3c594a9748212c92520318b2c4125eab2763a636317c2e179ee8e1288b2be",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "zip",
+       "label": "Zip",
+       "rank": 1
+      },
+      {
+       "name": "eli-v3_3.0.202_amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/eli-v3_3.0.202_amd64.deb",
+       "size": 254306174,
+       "sha256": "d9bdd13c33ff1c313b947fe80c4815c569fa5ded23d39ef1156ce10c262a37d8",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v3-3.0.202-windows-portable-full.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-windows-portable-full.zip",
+       "size": 1610896529,
+       "sha256": "68810b59e23fe418497defc4039b97b88fcfd11f32d0c9717329316b1bf9392e",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable, everything included",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v3.0-3.0.202-linux-portable.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3.0-3.0.202-linux-portable.tar.gz",
+       "size": 689276589,
+       "sha256": "41687922fc983e8b878b040895b638fb01d7bbcb1127ae98f6873f0454c94461",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v3-3.0.202-windows-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-windows-portable.zip",
+       "size": 616971387,
+       "sha256": "850d722d232e84d10896c314f36ab7f260bfd1ae4b456717c4ef434d04d01cf5",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable",
+       "rank": 4
+      },
+      {
+       "name": "ELI_v3-3.0.202-windows-arm64-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-windows-arm64-portable.zip",
+       "size": 616998074,
+       "sha256": "c4576cb3ae2f8ca759f33de5a9a079c5b5940bb12fa23684ce3d889d03301b54",
+       "os": "windows",
+       "arch": "arm64",
+       "kind": "portable",
+       "label": "Portable (ARM64)",
+       "rank": 5
+      },
+      {
+       "name": "eli_v3-3.0.202-py3-none-any.whl",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/eli_v3-3.0.202-py3-none-any.whl",
+       "size": 4913272,
+       "sha256": "97cf5ca851bd7901dd99d0a0d534326260510b8c133484bb2c1643ca20101129",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python wheel",
+       "rank": 70
+      },
+      {
+       "name": "ELI_v3-3.0.202-wheelhouse-arm64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-wheelhouse-arm64.tar.gz",
+       "size": 403464747,
+       "sha256": "17d1c1968e303269b13e7716c7ece7ab53923c5d6fc00bd182a6614ca43c95c5",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse (ARM64)",
+       "rank": 71
+      },
+      {
+       "name": "ELI_v3-3.0.202-wheelhouse.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-wheelhouse.tar.gz",
+       "size": 993352626,
+       "sha256": "931de1d2fb834c96ca8e45220a2a6edcfa33cd03d162dd9afa9f0c6838ea693e",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse",
+       "rank": 71
+      },
+      {
+       "name": "eli_v3-3.0.202.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/eli_v3-3.0.202.tar.gz",
+       "size": 6854908,
+       "sha256": "f518de3761e196bd41d5b284ad45e20fe339a2b67db179b874f57e25ce3ba836",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python source distribution",
+       "rank": 72
+      },
+      {
+       "name": "ELI_v3-3.0.202-gpl-sources.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/ELI_v3-3.0.202-gpl-sources.tar.gz",
+       "size": 3485,
+       "sha256": "9ca2f8b06b5c9e3f41664bb39d2f0695ad5873f642bfcfa9f6d2f369dbf45458",
+       "os": "any",
+       "kind": "source",
+       "label": "GPL sources",
+       "rank": 80
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.202/SHA256SUMS.txt",
+       "size": 1730,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      }
+     ]
+    },
     {
      "version": "3.0.201",
      "tag": "v3.0.201",
@@ -676,340 +1032,6 @@
        "rank": 90
       }
      ]
-    },
-    {
-     "version": "3.0.197",
-     "tag": "v3.0.197",
-     "date": "2026-12-23",
-     "notes": "# ELI v3 3.0.197\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs (CUDA and Vulkan, Linux and Windows) of\nthis build's llama.cpp are on the `gpu-packs` pre-release; ELI installs the one for\nthe machine's GPU.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nThird-party source: any package under the GPL the builds carry (THIRD_PARTY_NOTICES.md\nnames them; SOURCES.md says when there is none). Their exact\nsource, at the versions these builds carry, is attached here as\n`ELI_v3-3.0.197-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v3.0/compare/v3.0.195...v3.0.197",
-     "files": [
-      {
-       "name": "ELI_v3-3.0.197-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-macos-arm64.dmg",
-       "size": 1107246954,
-       "sha256": "a6fe2f516c98cb3e255a6066493c29295db2a9ca9c0f04e1c15dd9c0601b7752",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v3-3.0.197-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-x86_64.AppImage",
-       "size": 1190185464,
-       "sha256": "2c55546e79ebc4b736f37022a9331fa75ad9e561f811df7d9fd44003cef8d810",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI-Setup-3.0.197.exe",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI-Setup-3.0.197.exe",
-       "size": 953447381,
-       "sha256": "e0114a0458ff3d411b53cedb416b2375a279a77144142a844faff4affd3f190f",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v3-3.0.197-windows-x64.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-windows-x64.zip",
-       "size": 1114884179,
-       "sha256": "4b8649f23f798651584d5aa126956e152c7dc4f248bda1992234dd18868f6b72",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "zip",
-       "label": "Zip",
-       "rank": 1
-      },
-      {
-       "name": "eli-v3_3.0.197_amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/eli-v3_3.0.197_amd64.deb",
-       "size": 254825834,
-       "sha256": "b7e4b921596f5142573b469a0a143760b7024a558c9034180c2351d17c92f138",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v3-3.0.197-windows-portable-full.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-windows-portable-full.zip",
-       "size": 1625253237,
-       "sha256": "a06f8b330cea8eaba199fe8fb4f0f491416e0544d02148c3df9d1c1f1ad2358f",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable, everything included",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v3.0-3.0.197-linux-portable.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3.0-3.0.197-linux-portable.tar.gz",
-       "size": 689963100,
-       "sha256": "6c6293a17be5f39f9127cf2f162088a369530e94c69332dbb4247b305c05afdd",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v3-3.0.197-windows-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-windows-portable.zip",
-       "size": 617632812,
-       "sha256": "8e1c35d8cafcf97fdee1d0410c33b548cbf40ab0a938c3b0679ee83d6093560e",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable",
-       "rank": 4
-      },
-      {
-       "name": "ELI_v3-3.0.197-windows-arm64-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-windows-arm64-portable.zip",
-       "size": 617659095,
-       "sha256": "407422b7c7902b1a2d6bd4e4976e8aad020f689af4d747bd6f1a12488a929422",
-       "os": "windows",
-       "arch": "arm64",
-       "kind": "portable",
-       "label": "Portable (ARM64)",
-       "rank": 5
-      },
-      {
-       "name": "eli_v3-3.0.197-py3-none-any.whl",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/eli_v3-3.0.197-py3-none-any.whl",
-       "size": 5221102,
-       "sha256": "da82cede09997b7a44dbf1763192c81b3dad2ad472441bdcf9683ef6173c39e4",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python wheel",
-       "rank": 70
-      },
-      {
-       "name": "ELI_v3-3.0.197-wheelhouse-arm64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-wheelhouse-arm64.tar.gz",
-       "size": 416772267,
-       "sha256": "9564fd40837a7cb5969fb770700088fdd95dec3dad5b3a5ea11f57202199f159",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse (ARM64)",
-       "rank": 71
-      },
-      {
-       "name": "ELI_v3-3.0.197-wheelhouse.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-wheelhouse.tar.gz",
-       "size": 1007025631,
-       "sha256": "d96a676279ef8d3a545dded47758a1f59471ae259938e5662f2f0cd742dc4d72",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse",
-       "rank": 71
-      },
-      {
-       "name": "eli_v3-3.0.197.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/eli_v3-3.0.197.tar.gz",
-       "size": 7213205,
-       "sha256": "81bdcb8d5cc989e074ed40c3f83b10396b3ae01bbe5af1cd1c225578f2a66318",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python source distribution",
-       "rank": 72
-      },
-      {
-       "name": "ELI_v3-3.0.197-gpl-sources.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/ELI_v3-3.0.197-gpl-sources.tar.gz",
-       "size": 3484,
-       "sha256": "86a89e4079875866e0ab97a415929d522158e39bcf40f5e5ab44ee5553635350",
-       "os": "any",
-       "kind": "source",
-       "label": "GPL sources",
-       "rank": 80
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.197/SHA256SUMS.txt",
-       "size": 1633,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      }
-     ]
-    },
-    {
-     "version": "3.0.195",
-     "tag": "v3.0.195",
-     "date": "2026-12-22",
-     "notes": "# ELI v3 3.0.195\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs (CUDA and Vulkan, Linux and Windows) of\nthis build's llama.cpp are on the `gpu-packs` pre-release; ELI installs the one for\nthe machine's GPU.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nThird-party source: any package under the GPL the builds carry (THIRD_PARTY_NOTICES.md\nnames them; SOURCES.md says when there is none). Their exact\nsource, at the versions these builds carry, is attached here as\n`ELI_v3-3.0.195-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v3.0/compare/v3.0.194...v3.0.195",
-     "files": [
-      {
-       "name": "ELI_v3-3.0.195-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-macos-arm64.dmg",
-       "size": 1094938446,
-       "sha256": "36c73d54fc76b6787ca8e78d53293ac88cb96a070190ce479a3c442abe7ee9bf",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v3-3.0.195-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-x86_64.AppImage",
-       "size": 1189984760,
-       "sha256": "a9f87217d7691cfa0d827f0737af5deb7c59637ca0bb843d924c812a4b254739",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI-Setup-3.0.195.exe",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI-Setup-3.0.195.exe",
-       "size": 953718198,
-       "sha256": "7c8e280aa886f1145b69875cb07e28d24a2e92ed60edacae321d9fd4a17134c7",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v3-3.0.195-windows-x64.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-windows-x64.zip",
-       "size": 1114249863,
-       "sha256": "c47aae0655b351ca61e9de0bd188c5cd54772a1844dfd75459833d47bc0fb1ae",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "zip",
-       "label": "Zip",
-       "rank": 1
-      },
-      {
-       "name": "eli-v3_3.0.195_amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/eli-v3_3.0.195_amd64.deb",
-       "size": 254711692,
-       "sha256": "c7d9067e33e548ec797abf693cedb96c24a92353dd2a3fa56b40851167d129b6",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v3-3.0.195-windows-portable-full.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-windows-portable-full.zip",
-       "size": 1624039253,
-       "sha256": "36e433deff92918972e5f6c0ec5e33b9c54c8125324703b3596c34ec5e669908",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable, everything included",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v3.0-3.0.195-linux-portable.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3.0-3.0.195-linux-portable.tar.gz",
-       "size": 689783954,
-       "sha256": "0afb0ee7a1bc557ce176ae883f12dc33faebf55335eda1a047a13b56d9b6227a",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v3-3.0.195-windows-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-windows-portable.zip",
-       "size": 617387670,
-       "sha256": "2a057609e049ea3af29ab330d60b5f911acf6e3c6d91845cd18c6bd7a3473e14",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable",
-       "rank": 4
-      },
-      {
-       "name": "ELI_v3-3.0.195-windows-arm64-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-windows-arm64-portable.zip",
-       "size": 617413294,
-       "sha256": "420aa56db896f9afc61e8eed231372bfb63d9ccafbed23083f5bb30427e4d508",
-       "os": "windows",
-       "arch": "arm64",
-       "kind": "portable",
-       "label": "Portable (ARM64)",
-       "rank": 5
-      },
-      {
-       "name": "eli_v3-3.0.195-py3-none-any.whl",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/eli_v3-3.0.195-py3-none-any.whl",
-       "size": 5202320,
-       "sha256": "504604c1f3db87e26af0e73a781619219d834c03358a9f0ae27849ec52f91b1c",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python wheel",
-       "rank": 70
-      },
-      {
-       "name": "ELI_v3-3.0.195-wheelhouse-arm64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-wheelhouse-arm64.tar.gz",
-       "size": 416475882,
-       "sha256": "889fc2e9f6553fec273e60b0d983ce9ee9c3f10271a60df5ecc375e2501f20a0",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse (ARM64)",
-       "rank": 71
-      },
-      {
-       "name": "ELI_v3-3.0.195-wheelhouse.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-wheelhouse.tar.gz",
-       "size": 1006584010,
-       "sha256": "002a73ffe3b3f720ba4f6cdd63eff4025fe68fe102eafdf96a7f2d8fa39ff656",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse",
-       "rank": 71
-      },
-      {
-       "name": "eli_v3-3.0.195.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/eli_v3-3.0.195.tar.gz",
-       "size": 7137519,
-       "sha256": "bfb94d3e5dc9c79ab9ceee07583a16d590fc7ef51936f4d4ad848ce005dc9b35",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python source distribution",
-       "rank": 72
-      },
-      {
-       "name": "ELI_v3-3.0.195-gpl-sources.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/ELI_v3-3.0.195-gpl-sources.tar.gz",
-       "size": 3277,
-       "sha256": "5ac24a692ddd1e022924117fe5c61f28f80a468460efd20a80a27ce42dd04184",
-       "os": "any",
-       "kind": "source",
-       "label": "GPL sources",
-       "rank": 80
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "url": "https://github.com/ShadowESC95/ELI_v3.0/releases/download/v3.0.195/SHA256SUMS.txt",
-       "size": 1633,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      }
-     ]
     }
    ]
   },
@@ -1020,6 +1042,362 @@
    "kind": "core",
    "tagline": "The previous generation, still maintained, for machines and setups that rely on it.",
    "versions": [
+    {
+     "version": "2.5.58",
+     "tag": "v2.5.58",
+     "date": "2026-12-31",
+     "notes": "# ELI v2 2.5.58\n\n**One engine step for every graphics card.** NVIDIA, AMD, Intel, built-in graphics and both kinds of Mac are set up by the same installer step. ELI tests each card against the processor on your own computer before it uses it. A card that gets it wrong is left out, and ELI says so. NVIDIA cards older or newer than the ones covered before work too.\n\n**On a Mac** ELI finds the programs Homebrew and MacPorts installed when you open it from the Finder, and converts documents with the LibreOffice app if you have it.\n\n**The documents are right again.** Every one was read from start to end against the code: old counts, pages and scripts that are gone, and a third-party notice that named the wrong licence. The README is written anew.\n\nThe address to write to is now clearbuild.tech@proton.me.\n\n**Not proven yet:** no real AMD or Intel graphics card has been tried. The Mac apps were opened on GitHub's Macs, not on a person's.\n\nELI v2 is kept stable: it gets fixes. New features go into ELI v3.\n\n---\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). The app offers the GPU pack for this\ncomputer's card on its first start, from the `gpu-packs` pre-release.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nSource: ELI's own is this tag of the repository. The builds also carry packages under the\nGPL (piper-tts with espeak-ng compiled into it, and PyAutoGUI's helpers; THIRD_PARTY_NOTICES.md\nnames them). Their exact source, at the versions these builds carry, is attached here as\n`ELI_v2-2.5.58-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf, chardet,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v2.0/compare/v2.5.57...v2.5.58\n",
+     "files": [
+      {
+       "name": "ELI_v2-2.5.58-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-macos-arm64.dmg",
+       "size": 1393861782,
+       "sha256": "dd072d5bace2b6b69c29b42c37c8286f28acad548a7a553c3f5fed9470866f5e",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v2-2.5.58-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-x86_64.AppImage",
+       "size": 1418902008,
+       "sha256": "03c1deaaa57818b64c1e0735f03632131d6e7a16bb2512027d15830c2398dd6c",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI-Setup-2.5.58.exe",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI-Setup-2.5.58.exe",
+       "size": 1217159222,
+       "sha256": "1ad8ff252e725b76773cd60e24c77ce8c8f2f4ceba23fa95d03b9f4fe2792a57",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v2-2.5.58-amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-amd64.deb",
+       "size": 10469584,
+       "sha256": "1dcd72efc3d2c08bd1d9148ec1669feefc984248bd8a7f11d059662d9084eef1",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.58-macos-intel.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-macos-intel.dmg",
+       "size": 1263633846,
+       "sha256": "eb1ec3e578dffabebd3a053df2570491b59a34d6b0f5b2830fd2fde89f95c6e2",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.58-windows-x64.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-windows-x64.zip",
+       "size": 1369962177,
+       "sha256": "0278c753c431de0c7b67ec04692c8d0aa30001631030c4b5781727f7e173ea80",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "zip",
+       "label": "Zip",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.58-linux-portable.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-linux-portable.tar.gz",
+       "size": 969926342,
+       "sha256": "f869ebb5f1c59977859c0ef6a193367eabf3ef4cf9f8a9dcb8c76980b5116981",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v2-2.5.58-windows-portable-full.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-windows-portable-full.zip",
+       "size": 1664294732,
+       "sha256": "3bc2a2b770785793c212051a4e8adbb3b0821a1280194dc24223584ed59cae98",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable, everything included",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v2-2.5.58-windows-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-windows-portable.zip",
+       "size": 610330702,
+       "sha256": "1ae8d05db4d1692953c9877a30918c31e91042967aed6dfe466e129b50c9a1d1",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable",
+       "rank": 4
+      },
+      {
+       "name": "ELI_v2-2.5.58-windows-arm64-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-windows-arm64-portable.zip",
+       "size": 610349910,
+       "sha256": "b2cb319b628897bea1a4c96d40d0b425ce7b84b9ccff6fe9f91c7a47a19a49ae",
+       "os": "windows",
+       "arch": "arm64",
+       "kind": "portable",
+       "label": "Portable (ARM64)",
+       "rank": 5
+      },
+      {
+       "name": "eli_v2_0-2.5.58-py3-none-any.whl",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/eli_v2_0-2.5.58-py3-none-any.whl",
+       "size": 2803204,
+       "sha256": "b525ef8fa3b26a77558e7201c441d3eed5d29b3e15058ba655613e61f01a2721",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python wheel",
+       "rank": 70
+      },
+      {
+       "name": "ELI_v2-2.5.58-wheelhouse-arm64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-wheelhouse-arm64.tar.gz",
+       "size": 417206054,
+       "sha256": "e8d8548e0b788e8fc80e7ef46469ee57035fe5fe9e53411a40e7a2305c22de13",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse (ARM64)",
+       "rank": 71
+      },
+      {
+       "name": "ELI_v2-2.5.58-wheelhouse.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-wheelhouse.tar.gz",
+       "size": 1053909883,
+       "sha256": "7917a29fe131cf5f03d41d60adf503c5adc2acb8622af66c0a1fe0411a5a210e",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse",
+       "rank": 71
+      },
+      {
+       "name": "eli_v2_0-2.5.58.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/eli_v2_0-2.5.58.tar.gz",
+       "size": 4291042,
+       "sha256": "99e06d6d8fbb8496b947070312f3bf9cb3f57cbd8183519f80a5c05775d18ac9",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python source distribution",
+       "rank": 72
+      },
+      {
+       "name": "ELI_v2-2.5.58-gpl-sources.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/ELI_v2-2.5.58-gpl-sources.tar.gz",
+       "size": 31694819,
+       "sha256": "f19a23eee6ec5f5966774d1aa90216e7ff365b63c6bdade25416176138cc38cd",
+       "os": "any",
+       "kind": "source",
+       "label": "GPL sources",
+       "rank": 80
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.58/SHA256SUMS.txt",
+       "size": 1717,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      }
+     ]
+    },
+    {
+     "version": "2.5.57",
+     "tag": "v2.5.57",
+     "date": "2026-12-30",
+     "notes": "# ELI v2 2.5.57\n\n**A Mac app that opens, for both kinds of Mac.** There are now two: `-macos-arm64.dmg` for an Apple chip (macOS 14 or later) and `-macos-intel.dmg` for an Intel Mac (macOS 13.5 or later). 2.5.56 had one, for Apple chips alone, and parts of it needed a newer macOS than it said: macOS answered \"not supported on this Mac\".\n\nA release is now published only after macOS has opened the finished download on both kinds of Mac. These were GitHub's Macs, not a person's. On an Intel Mac models run on the processor, and there is no image generation.\n\nAlso: Intel's licence terms go with the libraries of Intel's inside the speech recognition engine.\n\nNothing else in ELI v2 has changed.\n\n---\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs refresh on the `gpu-packs`\npre-release when this tag is pushed.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nSource: ELI's own is this tag of the repository. The builds also carry packages under the\nGPL (piper-tts with espeak-ng compiled into it, and PyAutoGUI's helpers; THIRD_PARTY_NOTICES.md\nnames them). Their exact source, at the versions these builds carry, is attached here as\n`ELI_v2-2.5.57-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf, chardet,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v2.0/compare/v2.5.56...v2.5.57\n",
+     "files": [
+      {
+       "name": "ELI_v2-2.5.57-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-macos-arm64.dmg",
+       "size": 1400968708,
+       "sha256": "7512d74f24490462794fa6ecd77635e6b474edf5214fecc5888270fc3dd09663",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v2-2.5.57-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-x86_64.AppImage",
+       "size": 1419172344,
+       "sha256": "60eb810d76cc224c1e5269bc1b281b49507096c1f3c1998741929d030f98bf92",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI-Setup-2.5.57.exe",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI-Setup-2.5.57.exe",
+       "size": 1217938343,
+       "sha256": "a0c2d94fe1d7e1dcc4e4afa42d9e8e5a50efdd2e411ae94025c6ee37cd4ea0d2",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_v2-2.5.57-amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-amd64.deb",
+       "size": 10789950,
+       "sha256": "bc629af9449b306ae932ffe1df1c4f6914177abae8bf84fde14277b5601aa9b6",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.57-macos-intel.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-macos-intel.dmg",
+       "size": 1251754952,
+       "sha256": "db0fe62d59ba75b5b930441c8fd9f82c2ba86a7fe810a9146fd65722203c4707",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.57-windows-x64.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-windows-x64.zip",
+       "size": 1370234566,
+       "sha256": "1d5bd7f0e7cd16d83d091b3b6baadea038dbf31e8a2de16439bd0568073d7c85",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "zip",
+       "label": "Zip",
+       "rank": 1
+      },
+      {
+       "name": "ELI_v2-2.5.57-linux-portable.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-linux-portable.tar.gz",
+       "size": 1036648224,
+       "sha256": "9005d7a20b9aa5aebf36390c40f6d4c8ca618c8687b6742ef4436ea6a78dcb2b",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v2-2.5.57-windows-portable-full.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-windows-portable-full.zip",
+       "size": 1664570470,
+       "sha256": "1ee1c729d47dc0f83d6d7e99780c9120b732f004b2dd88ce201c8b07f07b3d62",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable, everything included",
+       "rank": 3
+      },
+      {
+       "name": "ELI_v2-2.5.57-windows-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-windows-portable.zip",
+       "size": 610606415,
+       "sha256": "5775ea3b9298476622b666abf7bebb656b6fce535fc55c6a2b0369b79980527c",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "portable",
+       "label": "Portable",
+       "rank": 4
+      },
+      {
+       "name": "ELI_v2-2.5.57-windows-arm64-portable.zip",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-windows-arm64-portable.zip",
+       "size": 610625653,
+       "sha256": "eabb08239439c721e05d3e85c1ae1dfd48c795afddccbd518ad0dbf82e72394d",
+       "os": "windows",
+       "arch": "arm64",
+       "kind": "portable",
+       "label": "Portable (ARM64)",
+       "rank": 5
+      },
+      {
+       "name": "eli_v2_0-2.5.57-py3-none-any.whl",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/eli_v2_0-2.5.57-py3-none-any.whl",
+       "size": 2808917,
+       "sha256": "afb93a02bd5cea19496fb145929832ba9866ab7383196e505794b0f93126030d",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python wheel",
+       "rank": 70
+      },
+      {
+       "name": "ELI_v2-2.5.57-wheelhouse-arm64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-wheelhouse-arm64.tar.gz",
+       "size": 417208620,
+       "sha256": "0ecade6388c0f17388ee99c62d2a6d7cd20967a4e729d81f3d1b015b73e305e8",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse (ARM64)",
+       "rank": 71
+      },
+      {
+       "name": "ELI_v2-2.5.57-wheelhouse.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-wheelhouse.tar.gz",
+       "size": 1053910140,
+       "sha256": "4c0ba469f21083b5f014776e5309469a54ed58541c3863e4ebcb173c1c369c88",
+       "os": "any",
+       "kind": "developer",
+       "label": "Offline wheelhouse",
+       "rank": 71
+      },
+      {
+       "name": "eli_v2_0-2.5.57.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/eli_v2_0-2.5.57.tar.gz",
+       "size": 4362508,
+       "sha256": "4b5223f328f08dee33ea8a9534a512ff780868a51f2c22594382eed653aa0872",
+       "os": "any",
+       "kind": "developer",
+       "label": "Python source distribution",
+       "rank": 72
+      },
+      {
+       "name": "ELI_v2-2.5.57-gpl-sources.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/ELI_v2-2.5.57-gpl-sources.tar.gz",
+       "size": 31694820,
+       "sha256": "517afb1022e6cbfe235c9214c2ce7b7280e5286e5d0715462e8c33bf0be91df9",
+       "os": "any",
+       "kind": "source",
+       "label": "GPL sources",
+       "rank": 80
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.57/SHA256SUMS.txt",
+       "size": 1717,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      }
+     ]
+    },
     {
      "version": "2.5.56",
      "tag": "v2.5.56",
@@ -1687,340 +2065,6 @@
        "rank": 90
       }
      ]
-    },
-    {
-     "version": "2.5.52",
-     "tag": "v2.5.52",
-     "date": "2026-12-17",
-     "notes": "# ELI v2 2.5.52\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs refresh on the `gpu-packs`\npre-release when this tag is pushed.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nSource: ELI's own is this tag of the repository. The builds also carry packages under the\nGPL (piper-tts with espeak-ng compiled into it, and PyAutoGUI's helpers; THIRD_PARTY_NOTICES.md\nnames them). Their exact source, at the versions these builds carry, is attached here as\n`ELI_v2-2.5.52-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf, chardet,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v2.0/compare/v2.5.51...v2.5.52",
-     "files": [
-      {
-       "name": "ELI_v2-2.5.52-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-macos-arm64.dmg",
-       "size": 1414714599,
-       "sha256": "dfeb05e809ffae2cfe0f1960dd62c09f4977e9f0cba21b4575f12dff09d2dd5e",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v2-2.5.52-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-x86_64.AppImage",
-       "size": 1417931256,
-       "sha256": "cbbfc53a2e1b0c0336b0c5da87fe346827f71bf461bb85c8d71d5aaf5dacd24a",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI-Setup-2.5.52.exe",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI-Setup-2.5.52.exe",
-       "size": 1215078948,
-       "sha256": "27ae228ff59240e29a6d9c4604be0047ff7b6188998ddf70f23bb3df69765807",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v2-2.5.52-amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-amd64.deb",
-       "size": 10737534,
-       "sha256": "b51c0fd1c96226e3404554e31f071e941ce2d12bfa9c01253875234cdcfa0847",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v2-2.5.52-windows-x64.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-windows-x64.zip",
-       "size": 1367084073,
-       "sha256": "7a32f4b0c93376e0d2c78a3a12b9e19df257706626157e765a07503fcdf5b69b",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "zip",
-       "label": "Zip",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v2-2.5.52-linux-portable.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-linux-portable.tar.gz",
-       "size": 1036585948,
-       "sha256": "fac075c8200fb494491ee6bb6f83ca5722c91f8b4f67d23746ceb9c0062cc571",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v2-2.5.52-windows-portable-full.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-windows-portable-full.zip",
-       "size": 1663029919,
-       "sha256": "1b1cdb6cfce7b7f37fca030b62b1641d0b4ddf387f85fcae8f055d83a0e97b00",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable, everything included",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v2-2.5.52-windows-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-windows-portable.zip",
-       "size": 610545186,
-       "sha256": "bfb300c79c3049185e8052a7a083eae92454d369b4aefe5fd0a379868ecbb533",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable",
-       "rank": 4
-      },
-      {
-       "name": "ELI_v2-2.5.52-windows-arm64-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-windows-arm64-portable.zip",
-       "size": 610564268,
-       "sha256": "227aa28dd3a8d6c85a75a7b000251de0df0284c2c963c4877666dcb5d927f9d7",
-       "os": "windows",
-       "arch": "arm64",
-       "kind": "portable",
-       "label": "Portable (ARM64)",
-       "rank": 5
-      },
-      {
-       "name": "eli_v2_0-2.5.52-py3-none-any.whl",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/eli_v2_0-2.5.52-py3-none-any.whl",
-       "size": 2806661,
-       "sha256": "9590ba3fce1cdadd2925a260a4ba2ece1e9a44f63334fa0bfc5c20acc1510db7",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python wheel",
-       "rank": 70
-      },
-      {
-       "name": "ELI_v2-2.5.52-wheelhouse-arm64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-wheelhouse-arm64.tar.gz",
-       "size": 417169497,
-       "sha256": "c42845a7201490de0268bd310c7bb18b5827e13eff9cf425211973bdecbfcb7d",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse (ARM64)",
-       "rank": 71
-      },
-      {
-       "name": "ELI_v2-2.5.52-wheelhouse.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-wheelhouse.tar.gz",
-       "size": 1052430025,
-       "sha256": "dc24914e7fb7a2b292faa1c440bf0e1ee292e0e1d401b18dfcf28440058e50b0",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse",
-       "rank": 71
-      },
-      {
-       "name": "eli_v2_0-2.5.52.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/eli_v2_0-2.5.52.tar.gz",
-       "size": 4333415,
-       "sha256": "43e540b0c3db7a3e09d20ad2a684276aba21858df8fc2da277eb94e1192aef7f",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python source distribution",
-       "rank": 72
-      },
-      {
-       "name": "ELI_v2-2.5.52-gpl-sources.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/ELI_v2-2.5.52-gpl-sources.tar.gz",
-       "size": 31695045,
-       "sha256": "4166e1a4fb48dd11c1e78d3b2918d3d61577d84eed2347315ad0324805eb96da",
-       "os": "any",
-       "kind": "source",
-       "label": "GPL sources",
-       "rank": 80
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.52/SHA256SUMS.txt",
-       "size": 1621,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      }
-     ]
-    },
-    {
-     "version": "2.5.51",
-     "tag": "v2.5.51",
-     "date": "2026-12-15",
-     "notes": "# ELI v2 2.5.51\n\nFull release: frozen bundles (AppImage / dmg / exe) plus pip-installable wheel,\nsource tarball, Debian package, Windows lean portable (source + wheel),\nWindows on ARM (WoA) lean portable (experimental), and offline Windows wheelhouse\narchives (x64 + arm64). GPU acceleration packs refresh on the `gpu-packs`\npre-release when this tag is pushed.\n\nLinux: the AppImage needs glibc 2.39 or newer (check with\n`ldd --version`; docs/CROSS_PLATFORM.md lists which distributions that is).\nOn an older system use the linux-portable package, which installs from source.\n\nSource: ELI's own is this tag of the repository. The builds also carry packages under the\nGPL (piper-tts with espeak-ng compiled into it, and PyAutoGUI's helpers; THIRD_PARTY_NOTICES.md\nnames them). Their exact source, at the versions these builds carry, is attached here as\n`ELI_v2-2.5.51-gpl-sources.tar.gz`; the SOURCES.md inside lists each file and where it came from.\nThe packages under the LGPL (Qt for Python and the Qt libraries inside it, zeroconf, chardet,\npython-xlib and the others it names) are not attached: LGPL_SOURCES.md, in the same archive,\ngives each one's version and the address of that version's source.\n\nVerify: `sha256sum -c SHA256SUMS.txt`\n\n\n**Full Changelog**: https://github.com/ShadowESC95/ELI_v2.0/compare/v2.5.50...v2.5.51",
-     "files": [
-      {
-       "name": "ELI_v2-2.5.51-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-macos-arm64.dmg",
-       "size": 1424295012,
-       "sha256": "90d9c417e081a258e3da2cc8458834caa0e82e8b3f93058d9b35e01afab8592f",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v2-2.5.51-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-x86_64.AppImage",
-       "size": 1405749752,
-       "sha256": "2df25bf9746449bb8cba93b2eadd0d6c590be8b4d23c7d29d0e04390343dc055",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI-Setup-2.5.51.exe",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI-Setup-2.5.51.exe",
-       "size": 1215184668,
-       "sha256": "4b75f869cb484ce2e8e2f6dda83d26f23efaa975d4d07ce17a7dab782381614f",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_v2-2.5.51-amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-amd64.deb",
-       "size": 10730538,
-       "sha256": "1088f064b3d615b83133f735903f900948993b2566f2a62c47a635851d88fdd5",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v2-2.5.51-windows-x64.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-windows-x64.zip",
-       "size": 1367069041,
-       "sha256": "ef81fd615e9a031627f1a13c1804772dc08d711b14a11aee3145172a9a337e89",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "zip",
-       "label": "Zip",
-       "rank": 1
-      },
-      {
-       "name": "ELI_v2-2.5.51-linux-portable.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-linux-portable.tar.gz",
-       "size": 1036579764,
-       "sha256": "4760d6cc7b04251b5771813a9426a312ddeaa0014eafb268a940fe5a2f6d67e4",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v2-2.5.51-windows-portable-full.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-windows-portable-full.zip",
-       "size": 1628414941,
-       "sha256": "bf9a0391aa93c5e9c796a3997143f68733dfc48cdba541105db611ab3d809d33",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable, everything included",
-       "rank": 3
-      },
-      {
-       "name": "ELI_v2-2.5.51-windows-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-windows-portable.zip",
-       "size": 610534055,
-       "sha256": "973d073a1b9bd4118512d5652b644538daf36025f9c26f216ecd6fbba79e51f9",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "portable",
-       "label": "Portable",
-       "rank": 4
-      },
-      {
-       "name": "ELI_v2-2.5.51-windows-arm64-portable.zip",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-windows-arm64-portable.zip",
-       "size": 610553137,
-       "sha256": "669f0f09f075c7126b946c06313c1e7a22119adc8c7696a100df5102c9c8c8fd",
-       "os": "windows",
-       "arch": "arm64",
-       "kind": "portable",
-       "label": "Portable (ARM64)",
-       "rank": 5
-      },
-      {
-       "name": "eli_v2_0-2.5.51-py3-none-any.whl",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/eli_v2_0-2.5.51-py3-none-any.whl",
-       "size": 2804047,
-       "sha256": "cbc3ca9d1084fcfacf2c87a1bd292047519c0355e896e90a691be91a9d1b4607",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python wheel",
-       "rank": 70
-      },
-      {
-       "name": "ELI_v2-2.5.51-wheelhouse-arm64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-wheelhouse-arm64.tar.gz",
-       "size": 417169521,
-       "sha256": "75575dec82251ba642ed4063ad9950e672758fb8366623e7215be2c79eb52c18",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse (ARM64)",
-       "rank": 71
-      },
-      {
-       "name": "ELI_v2-2.5.51-wheelhouse.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-wheelhouse.tar.gz",
-       "size": 1017827613,
-       "sha256": "b74943c8000e61466fa7627aff5cb1c06df4318591ecfc45b7f4d1285b06f8bc",
-       "os": "any",
-       "kind": "developer",
-       "label": "Offline wheelhouse",
-       "rank": 71
-      },
-      {
-       "name": "eli_v2_0-2.5.51.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/eli_v2_0-2.5.51.tar.gz",
-       "size": 4329934,
-       "sha256": "a5d67db9661b145748e3ab5421c7d347c0f5cc478ab68a434edec34ff33931b6",
-       "os": "any",
-       "kind": "developer",
-       "label": "Python source distribution",
-       "rank": 72
-      },
-      {
-       "name": "ELI_v2-2.5.51-gpl-sources.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/ELI_v2-2.5.51-gpl-sources.tar.gz",
-       "size": 31694825,
-       "sha256": "f64e36058eec2742bf9c058a07292552a31608f101ea6db25cf86536fb65b8e4",
-       "os": "any",
-       "kind": "source",
-       "label": "GPL sources",
-       "rank": 80
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "url": "https://github.com/ShadowESC95/ELI_v2.0/releases/download/v2.5.51/SHA256SUMS.txt",
-       "size": 1621,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      }
-     ]
     }
    ]
   },
@@ -2031,6 +2075,111 @@
    "kind": "addon",
    "tagline": "Governed legal case preparation: the papers in a dispute, checked law, a source-linked analysis.",
    "versions": [
+    {
+     "version": "0.8.25",
+     "tag": "v0.8.25",
+     "date": "2026-12-31",
+     "notes": "Governed legal case preparation: it takes the papers in a dispute, establishes what is said and by whom, finds and checks the law, and assembles a source-linked analysis for a named human to review. It renders no verdict.\n\n**A high-risk AI system under the EU AI Act (Article 6(2) and Annex III, point 8(a)). It has not been conformity-assessed or validated on real matters, and it is not legal advice.** Read the [documentation](https://github.com/ShadowESC95/ELI_Legal/blob/v0.8.25/docs/README.md), starting with the legal overview, before using it on a matter.\n\n## New in this version\n\n- **The Mac apps open on the Macs they are for.** They were built for the build machine's own macOS 15, and an older Mac refused them. They are now built for macOS 14 on Apple silicon and macOS 13.5 on Intel, an older Mac is told so in plain words, and a release is published only once macOS has opened the finished download on both kinds of Mac.\n- **Any graphics card, and tested before it is used.** NVIDIA, AMD, Intel and built-in graphics, and the cards in Macs of both kinds, are used without installing anything. ELI Legal first compares each card's answers with the processor's on your computer; a card that gives other answers is left out and Settings says so. The first use of a model takes up to half a minute longer for this, once.\n- **Scans are read on a Mac.** The app opened from the Finder did not see the Tesseract and Poppler that Homebrew or MacPorts installed; it does now.\n- **An icon of its own.** The ELI ring with LEGAL in it, in the window, the installers, the desktop entries and the web pages.\n- **pypdf 7.4.2,** so a crafted PDF cannot make reading it use up the memory.\n\n## Still to know\n\n- Benchmarks measure retrieval and linking against answers fixed in advance on public legislation. They are not a measure of accuracy on real matters, which has not been done. Before a real matter is relied on, an authorisation needs that evaluation as evidence, and a lawyer's validation of the legal-system packs.\n- Case law's later treatment (overruled, distinguished) needs a licensed citator source; the open databases ELI Legal reads do not supply it, so a case's standing goes to a person.\n- Tesseract and Poppler are not included in the installers: install Tesseract for photographs and scans to be read, and Poppler as well for scanned PDF pages.\n- The keys are kept in the secrets folder on the same machine: they protect a copy of the data folder, a backup or a disk image made without it, not the machine itself. Keep the machine on an encrypted disk (BitLocker, FileVault, LUKS) and back up the secrets folder with the data folder, stored apart: a lost key is lost data.\n- A repeal of part of a subsection, or of words within it, is not detected; a consolidated EU text is documentation, not the authentic text.\n\n## Which file\n\n| Your system | Download |\n|---|---|\n| Linux, nothing to install | `ELI_Legal-…-linux-x86_64.AppImage`: `chmod +x` it and run it |\n| Linux, installed for your user | `ELI_Legal-…-linux-x86_64.run`: `sh <file>` (and `--uninstall` to remove) |\n| Debian, Ubuntu | `eli-legal_…_amd64.deb`: `sudo apt install ./<file>` |\n| Windows 10 or 11, 64-bit | `ELI_Legal-…-windows-x64-setup.exe` |\n| macOS 14 or newer, Apple silicon (M1 and later) | `ELI_Legal-…-macos-arm64.dmg` |\n| macOS 13.5 or newer, Intel | `ELI_Legal-…-macos-x86_64.dmg` |\n\nEvery one of them includes the desktop application, the server with its browser application (`eli-legal serve`), and the command line. Your matters, the audit ledger and its key are kept in your user data folder, apart from the program; removing the program never removes them.\n\n## Before you run it\n\n- **These builds are not signed.** Windows SmartScreen and macOS Gatekeeper will warn. On a Mac: open it, click **Done**, then System Settings → Privacy & Security → **Open Anyway**, once. Check your download against `SHA256SUMS` first: `sha256sum -c SHA256SUMS --ignore-missing`.\n- **An installed copy needs a licence key:** one for ELI Legal, or an ELI v3 key that includes it. The terms are in `LICENSE`, shipped with every build.\n- The Linux builds are made on Ubuntu 22.04 and run there and on anything newer.\n\n## What was tested\n\n- **Linux:** the installer was installed, run through the synthetic dispute from filing to an approved, released report, and uninstalled; the AppImage ran the same dispute, and its desktop window was opened on a virtual display and typed into.\n- **Windows:** the program ran the synthetic dispute; the setup program was installed silently, started and uninstalled. The desktop application was not opened by a person.\n- **macOS (Intel and Apple silicon):** every file in the app was checked for the processor and macOS it needs, macOS opened the finished disk image on each kind, and the program ran the synthetic dispute. No person has used it on a Mac yet.\n- **Graphics:** two NVIDIA cards, through Vulkan and through CUDA. No AMD or Intel card has been tried yet, in a PC or in a Mac.\n- The test suite (desktop application, server, browser application, security, the whole lifecycle, the benchmarks) passes on Linux, Windows and macOS.\n- **Licensing:** the trial starting on first use and covering practice matters only (a real matter refused on a trial, in the services and the deployment gate); the trial not restarted by deleting its record or moving the data folder; an ended trial key starting no second trial; a key entered during the trial; the licence window entering a key and activating a purchase by itself, letting the store through the network guard for that request alone, and sending nothing with hard offline on; `eli-legal licence buy`.\n\nInstallation and first steps: [docs/6_manuals/01_installation.md](https://github.com/ShadowESC95/ELI_Legal/blob/v0.8.25/docs/6_manuals/01_installation.md).\n\n## Built in this run\n\n| Platform | Result |\n|---|---|\n| Linux | success |\n| Windows | success |\n| macOS | success |\n\n## SHA-256\n\n```\nc8cb001150185c6b211ec1d3186ced5a31561",
+     "files": [
+      {
+       "name": "ELI_Legal-0.8.25-linux-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-linux-x86_64.AppImage",
+       "size": 135674360,
+       "sha256": "c8cb001150185c6b211ec1d3186ced5a31561df8567922dd90ec12a3d7c22b77",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Legal-0.8.25-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-macos-arm64.dmg",
+       "size": 87191597,
+       "sha256": "5301c6969c61a21f9542ec74d3b92265a3a7bd72ee52b6ce295dbc24e600f07b",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Legal-0.8.25-windows-x64-setup.exe",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-windows-x64-setup.exe",
+       "size": 79112126,
+       "sha256": "c7ca45d2b4d9116effd62fb1b04a9776ffd906252c0fc39c551a955b1a1a7cd9",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Legal-0.8.25-macos-x86_64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-macos-x86_64.dmg",
+       "size": 126996844,
+       "sha256": "c7555c3b12a260fde7c5de9d2dc85618df23e887b4d93a457c79e22bd80007ac",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "eli-legal_0.8.25_amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/eli-legal_0.8.25_amd64.deb",
+       "size": 111376374,
+       "sha256": "f89c212d193268b35310b32a8eb003babf44e39126609993ac9717a858aae199",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_Legal-0.8.25-linux-x86_64.run",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-linux-x86_64.run",
+       "size": 148409318,
+       "sha256": "88aba1f740e8f30e443bd38af7d4a7a39e7eba10887302606d876bf3af0a0d8e",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "run",
+       "label": "Self-installing (.run)",
+       "rank": 2
+      },
+      {
+       "name": "ELI_Legal-0.8.25-linux-x86_64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-linux-x86_64.tar.gz",
+       "size": 148404004,
+       "sha256": "3e3ccef660466ec79b1e888093b6da0425edeb62e5702e053e5262b65787fec0",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "SHA256SUMS",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/SHA256SUMS",
+       "size": 802,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      },
+      {
+       "name": "ELI_Legal-0.8.25-sbom.cdx.json",
+       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.25/ELI_Legal-0.8.25-sbom.cdx.json",
+       "size": 56384,
+       "sha256": "dd21ae62b6e0964cc8c26749d24c6ff6cc010d38ba00caf10754c4b0590f98aa",
+       "os": "any",
+       "kind": "sbom",
+       "label": "Software bill of materials",
+       "rank": 91
+      }
+     ]
+    },
     {
      "version": "0.8.24",
      "tag": "v0.8.24",
@@ -2555,111 +2704,6 @@
        "rank": 91
       }
      ]
-    },
-    {
-     "version": "0.8.17",
-     "tag": "v0.8.17",
-     "date": "2026-11-23",
-     "notes": "Governed legal case preparation: it takes the papers in a dispute, establishes what is said and by whom, finds and checks the law, and assembles a source-linked analysis for a named human to review. It renders no verdict.\n\n**A high-risk AI system under the EU AI Act (Article 6(2) and Annex III, point 8(a)). It has not been conformity-assessed or validated on real matters, and it is not legal advice.** Read the [documentation](https://github.com/ShadowESC95/ELI_Legal/blob/v0.8.17/docs/README.md), starting with the legal overview, before using it on a matter.\n\n## New in this version\n\n- **Each kind of information kept for its own period.** A closed case's content is no longer one block with one date. Its **papers** (originals, text, search index), its **analysis**, its **reports**, its **evidence packs** and its **decision record** (runs, reviews, approvals, releases, holds, incidents) each have their own period, chosen at set-up and in Compliance → OA-09, with the reasons for the suggestions given: six years for papers (professional rules and limitation periods), ten for evidence packs (EU AI Act Art. 18) and for the decision record (Arts. 12, 14, 19), the analysis and reports as long as the papers unless set otherwise, the audit trail at least six months. Each kind is archived under its own key and retired on its own day by the routine checks (its key destroyed, or it is deleted), unless a preservation hold keeps it; the decision record goes last, only once nothing it accounts for is left, and cannot be set shorter than what it accounts for. **File → Closed cases** shows each kind's state and end date; reopening says what is no longer there. Controls DG-01.41, DG-01.43.\n- **Every case file encrypted on disk.** The original documents, every version of the report, the copies staged for release and the evidence packs ELI Legal keeps are sealed with AES-256-GCM under a key per case and kind, each file bound to its case and place: open or closed, a copy of the data folder without the secrets folder reads as nothing. Destroying a kind's key makes every copy unreadable, backups included. What is handed over on purpose (an evidence pack written to a folder you choose or downloaded, a report saved as PDF or Word) is plain where you put it, and recorded. Files from earlier versions are sealed, and 0.8.15's archives split by kind, the first time 0.8.16 starts. Control DG-01.42.\n- **The databases are encrypted.** The working database (matters, documents' text, the search index, findings) and the audit ledger are encrypted with SQLCipher (AES-256, every page and the write-ahead log) under a key made on first start, kept in the secrets folder and, on Windows, protected for the account running ELI Legal. A database an earlier version left plain is converted at the next start: the encrypted copy is checked (every row, the search index, the ledger's whole chain) before it replaces the plain one, which is then overwritten. A wrong or missing key is refused, never answered with an empty database. **Close ELI Legal (and its server) before starting 0.8.16 for the first time**, so the conversion has the files to itself. **Losing the key loses the databases:** save it once with `eli-legal database-key --out <file>` and keep it apart from the backups of `data/`. Control DG-01.44.\n- **What others do shows on your screen.** The desktop and the server share one set of live data on the main machine (the server started from Settings → System runs inside the desktop itself). Now, when someone else acts on the case you have open, in the browser or on another machine, the stage bar, the header and the page in front of you update within ten seconds without pressing F5, if it is a page that only shows the case (Home, Progress, Who does each step, Findings, Review and approve, Record of actions, Released to me, Documents); never while a dialog is open or work is running, so nothing being typed is lost.\n\n**Also new, from 0.8.15** (0.8.15 and 0.8.16 were built but not published: each failed a check on Windows, a type check and a file flush during the databases' conversion, both fixed here; everything they added is in this version):\n\n- **Closed cases: off the list, not lost, and reopened.** Closing a matter now asks what happens to its content: **archived** (the default: its documents, text, findings and reports sealed, encrypted with AES-256-GCM, each kind under a key of its own, proved to read back, then removed from the working database, overwritten), **kept**, or **deleted** for good. A closed matter leaves the case list; **File → Closed cases** lists them all, with where each one's content is and until when it is kept, and can view one, **reopen** it (its archive checked fingerprint by fingerprint and restored, its team given access again, anyone suspended since left out and named), archive it later, or delete it. When its retention period ends the routine checks destroy each kind's archive key, so no copy can be read again, unless a preservation hold keeps it. Control DG-01.41.\n- **No crash when closing a matter.** Choosing to delete a matter's content at closing crashed the desktop: the dialog's tick box was gone before it was read. Fixed for the ten decisions that ask a question beside their reasons (closing, preservation holds, restarts, checks, how a run ends, incidents and others), and tested with the real dialog.\n- **Processor, memory and graphics use, on any machine.** The status bar shows how busy the machine is and how much of it ELI Legal uses, with every graphics processor's use and memory: on Windows any maker's (from DXGI and Windows' own counters, in any language of Windows), on macOS Apple silicon's unified memory and Intel Macs' graphics, on Linux NVIDIA, AMD (its own memory, or the system memory an APU shares), Intel, Arm boards, Jetson and Snapdragon. Shared and unified memory are named as such; what a machine does not report is left out. View → Show or hide. Controls MO-01.10.\n- **Nobody checks their ",
-     "files": [
-      {
-       "name": "ELI_Legal-0.8.17-linux-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-linux-x86_64.AppImage",
-       "size": 219052536,
-       "sha256": "dcf04770d1dd426e3d22fb1c691e565587ca4b07c70de85666a381ee553fccb1",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Legal-0.8.17-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-macos-arm64.dmg",
-       "size": 88582199,
-       "sha256": "fe11d2c1fb6858e8b6fb1fa5affe2047157f7c49e60bbbcd25694a305283e90c",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Legal-0.8.17-windows-x64-setup.exe",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-windows-x64-setup.exe",
-       "size": 113529116,
-       "sha256": "43b24251743694470097db31353bb0c14f3ed3c88c82daf31fdabda08159f286",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Legal-0.8.17-macos-x86_64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-macos-x86_64.dmg",
-       "size": 95820714,
-       "sha256": "78d3b18c9daa92d7c89bb10b21ce63fa406afd61f8962a81b6a8fcc6ec788d8b",
-       "os": "macos",
-       "arch": "x64",
-       "kind": "dmg",
-       "label": "Intel",
-       "rank": 1
-      },
-      {
-       "name": "eli-legal_0.8.17_amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/eli-legal_0.8.17_amd64.deb",
-       "size": 187231836,
-       "sha256": "10312d817a9ed5a69a6981ae92845ff086d2124f2d3262e9a991a7e7070958aa",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_Legal-0.8.17-linux-x86_64.run",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-linux-x86_64.run",
-       "size": 232589402,
-       "sha256": "a7c75be189f389bc56803907552d4cd341c67de4c61afe9fad45046ba7af9871",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "run",
-       "label": "Self-installing (.run)",
-       "rank": 2
-      },
-      {
-       "name": "ELI_Legal-0.8.17-linux-x86_64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-linux-x86_64.tar.gz",
-       "size": 232584088,
-       "sha256": "31c2cf27694a18ae3b62d26a15dfaa66cc6ce523273d79c198c4f7bf3a506c4e",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "SHA256SUMS",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/SHA256SUMS",
-       "size": 802,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      },
-      {
-       "name": "ELI_Legal-0.8.17-sbom.cdx.json",
-       "url": "https://github.com/ShadowESC95/ELI_Legal/releases/download/v0.8.17/ELI_Legal-0.8.17-sbom.cdx.json",
-       "size": 56196,
-       "sha256": "725d411815532d87dc8538a0c2cc94e72c54c65d0df3fc0c20f74f3069897ef2",
-       "os": "any",
-       "kind": "sbom",
-       "label": "Software bill of materials",
-       "rank": 91
-      }
-     ]
     }
    ]
   },
@@ -2670,6 +2714,78 @@
    "kind": "addon",
    "tagline": "ELI's rooms as places to stand in: in a headset, or on a monitor.",
    "versions": [
+    {
+     "version": "0.9.30",
+     "tag": "v0.9.30",
+     "date": "2026-12-31",
+     "notes": "# ELI VR 0.9.30: on a Mac, ELI can hear you\n\n- **On a Mac ELI VR asks to use the microphone.** The app did not say why it wanted it, and macOS closes a program that listens without saying so.\n\nNot tried on a person's Mac yet: the finished download is opened on GitHub's Macs of both kinds, which have no microphone.\n",
+     "files": [
+      {
+       "name": "ELI_VR-0.9.30-macos-universal.zip",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/ELI_VR-0.9.30-macos-universal.zip",
+       "size": 1009361822,
+       "sha256": "d999f6d1f55f9781a3c64d2ed77c3d06ded63c6176655d1f5e639c129107c34a",
+       "os": "macos",
+       "arch": "universal",
+       "kind": "zip",
+       "label": "Apple silicon and Intel",
+       "rank": 0
+      },
+      {
+       "name": "ELI_VR-0.9.30-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/ELI_VR-0.9.30-x86_64.AppImage",
+       "size": 956967416,
+       "sha256": "6121cd045e0dd4d81145d739d2dae2f9093c6d07f60518309bec934487ee09cb",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI_VR-0.9.30-windows-x64.zip",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/ELI_VR-0.9.30-windows-x64.zip",
+       "size": 986931620,
+       "sha256": "d5b795f72a3083083dfff22ffdc7e354efcfff31ef2eb857adb159e241843a94",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "zip",
+       "label": "Zip",
+       "rank": 1
+      },
+      {
+       "name": "ELI_VR-0.9.30-linux-x86_64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/ELI_VR-0.9.30-linux-x86_64.tar.gz",
+       "size": 980018666,
+       "sha256": "0b72cf6c903dd20100b1b301236a2b10ce40466a7231d45ef9ea5451c0f10366",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "ELI_VR-0.9.30-source.zip",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/ELI_VR-0.9.30-source.zip",
+       "size": 600293937,
+       "sha256": "63fb4fc6ce5af4b88ff62fe448b164a6da069b98c2fdcc8b02cad0cc0be7e8d5",
+       "os": "any",
+       "kind": "source",
+       "label": "Source package",
+       "rank": 80
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.30/SHA256SUMS.txt",
+       "size": 483,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      }
+     ]
+    },
     {
      "version": "0.9.29",
      "tag": "v0.9.29",
@@ -3029,78 +3145,6 @@
        "rank": 90
       }
      ]
-    },
-    {
-     "version": "0.9.24",
-     "tag": "v0.9.24",
-     "date": "2026-11-19",
-     "notes": "# ELI VR 0.9.24 — the same rooms from less code\n\nNothing you see should change. This release takes out what ELI VR no longer used: the old generated room code with its shaders and pictures, an old controller model, settings nothing read, and checks that ran twice. The rooms, ELI's things and the bookcases now build their shapes through one shared kit, and the room shaders share one noise function.\n\nEvery room was compared piece by piece with 0.9.23 and is the same, and every shader was compiled on a real graphics driver. Not yet checked in a headset: if a room looks different (Deep Space, Workshop, Debug Bunker, Simulation Lab and Ocean are the ones whose shaders changed), that is a fault to report.\n\nAn environment name ELI VR does not know now opens the Orbital Core as it is today, not the retired first version of it.\n",
-     "files": [
-      {
-       "name": "ELI_VR-0.9.24-macos-universal.zip",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/ELI_VR-0.9.24-macos-universal.zip",
-       "size": 1010341999,
-       "sha256": "83d1085ba9e95e64cc275403d6f704c01926f25d23a9e3a858aee6f688b129bf",
-       "os": "macos",
-       "arch": "universal",
-       "kind": "zip",
-       "label": "Apple silicon and Intel",
-       "rank": 0
-      },
-      {
-       "name": "ELI_VR-0.9.24-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/ELI_VR-0.9.24-x86_64.AppImage",
-       "size": 956828152,
-       "sha256": "174b47882c378832035d8a5325f0587f9b983d523b73c8335d49e6305d366759",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI_VR-0.9.24-windows-x64.zip",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/ELI_VR-0.9.24-windows-x64.zip",
-       "size": 986747223,
-       "sha256": "3efde95b5365810236f544310aadd73448d4efa47974bde68136b0ec681a2e02",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "zip",
-       "label": "Zip",
-       "rank": 1
-      },
-      {
-       "name": "ELI_VR-0.9.24-linux-x86_64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/ELI_VR-0.9.24-linux-x86_64.tar.gz",
-       "size": 979861487,
-       "sha256": "ecab564806d3f0d878d4a6522ad6db68c49c04dc3deff3e6ac2a9dae9ff3bf1e",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "ELI_VR-0.9.24-source.zip",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/ELI_VR-0.9.24-source.zip",
-       "size": 600254592,
-       "sha256": "7a76d4d2435d619bdecc5b93157fabbe6f5e7ba5d0ade9b1ff32515b182f6106",
-       "os": "any",
-       "kind": "source",
-       "label": "Source package",
-       "rank": 80
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "url": "https://github.com/ShadowESC95/ELI_VR/releases/download/v0.9.24/SHA256SUMS.txt",
-       "size": 483,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      }
-     ]
     }
    ]
   },
@@ -3111,6 +3155,111 @@
    "kind": "addon",
    "tagline": "Platform content, images, video, games and code, made on your own computer, with ELI beside you.",
    "versions": [
+    {
+     "version": "0.3.5",
+     "tag": "v0.3.5",
+     "date": "2026-12-31",
+     "notes": "ELI Creation Station: platform content, images, video, games and code, made on this machine, with ELI beside you on the project.\n\n**v0.3.5: the Mac apps open on the Macs they are for.** They were built for the build machine's own macOS 15, and an older Mac refused them. They are now built for macOS 14 on Apple silicon and macOS 13.5 on Intel, an older Mac is told so in plain words, and a release is published only once macOS has opened the finished download on both kinds of Mac.\n\n**The main model runs on your graphics card.** On Windows and Linux it ran on the processor in every version before this one: the program asked itself to test the card with a command it did not have. NVIDIA, AMD, Intel and built-in graphics and both kinds of Mac are used now, each card first compared with the processor on your own computer. The first use takes up to half a minute longer for this, once. Tried on two NVIDIA cards; no AMD or Intel card has been tried yet.\n\n**The Coding studio works on its own,** with no ELI v3 on the computer. On a Mac, ELI says so when macOS keeps the windows out of what it may see of the screen.\n\n## Which file\n\n| Your system | Download |\n|---|---|\n| Linux, nothing to install | `ELI_Creation_Station-…-linux-x86_64.AppImage`: `chmod +x` it and run it |\n| Linux, installed for your user | `ELI_Creation_Station-…-linux-x86_64.run`: `sh <file>` (and `--uninstall` to remove) |\n| Debian, Ubuntu | `eli-creation_…_amd64.deb`: `sudo apt install ./<file>` |\n| Windows 10 or 11, 64-bit | `ELI_Creation_Station-…-windows-x64-setup.exe` |\n| macOS 14 or newer, Apple silicon (M1 and later) | `ELI_Creation_Station-…-macos-arm64.dmg` |\n| macOS 13.5 or newer, Intel | `ELI_Creation_Station-…-macos-x86_64.dmg` |\n\n## Before you run it\n\n- **These builds are not signed.** Windows SmartScreen and macOS Gatekeeper will warn. On a Mac: open it, click **Done**, then System Settings → Privacy & Security → **Open Anyway**, once. Check your download against `SHA256SUMS` first: `sha256sum -c SHA256SUMS --ignore-missing`.\n- **An installed copy runs a seven-day trial from its first use**, then needs a licence key: an ELI Creation Station key, or an ELI v3 key that includes it. The terms are in `LICENSE`, shipped with every build.\n- No model ships inside: choose a main model (a GGUF file, or a model server on this machine) in Settings, or open Creation Station from ELI v3 to use ELI v3's.\n\n## Built in this run\n\n| Platform | Result |\n|---|---|\n| Linux | success |\n| Windows | success |\n| macOS | success |\n\n## SHA-256\n\n```\n82ef9b331e45e4ae405f1249d7bcf826de7ad8f44c7b663ed66bfb723b8aad3c  ELI_Creation_Station-0.3.5-linux-x86_64.AppImage\n08ec254c24a1c250a45de081fbe8a443b4dfe80f718b69cdd1f6e8e02909c583  ELI_Creation_Station-0.3.5-linux-x86_64.run\naa825bc7b9330b57982755b3d53364318c2c823484a80a3cf1a2122f2dd1dbe0  ELI_Creation_Station-0.3.5-linux-x86_64.tar.gz\n56067354de6320ee7b27f1a9fd6ff2e9d923f4c6c39d99d029fe0456b59bf9ae  ELI_Creation_Station-0.3.5-macos-arm64.dmg\ndaf93ca811a4e0c58e806d19fda74cf2f20a0c9f077467627ee827233908f22d  ELI_Creation_Station-0.3.5-macos-x86_64.dmg\n27dd319ec3a48dca22012b87cb78f321150ed6aef35dd8f522f2442650092734  ELI_Creation_Station-0.3.5-sbom.cdx.json\n93d418aa0eb77cda2c80c892800a8c1610ce33aa330a3899b228454b65a5efb3  ELI_Creation_Station-0.3.5-windows-x64-setup.exe\n36a3873543eb2801088af266ba460bd6443eba795689f33217d87ba230db7da2  eli-creation_0.3.5_amd64.deb\n```\n",
+     "files": [
+      {
+       "name": "ELI_Creation_Station-0.3.5-linux-x86_64.AppImage",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-linux-x86_64.AppImage",
+       "size": 133564920,
+       "sha256": "82ef9b331e45e4ae405f1249d7bcf826de7ad8f44c7b663ed66bfb723b8aad3c",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "appimage",
+       "label": "AppImage: any distribution, nothing installed",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-macos-arm64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-macos-arm64.dmg",
+       "size": 84370224,
+       "sha256": "56067354de6320ee7b27f1a9fd6ff2e9d923f4c6c39d99d029fe0456b59bf9ae",
+       "os": "macos",
+       "arch": "arm64",
+       "kind": "dmg",
+       "label": "Apple silicon (M1 and later)",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-windows-x64-setup.exe",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-windows-x64-setup.exe",
+       "size": 69500713,
+       "sha256": "93d418aa0eb77cda2c80c892800a8c1610ce33aa330a3899b228454b65a5efb3",
+       "os": "windows",
+       "arch": "x64",
+       "kind": "installer",
+       "label": "Installer",
+       "rank": 0
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-macos-x86_64.dmg",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-macos-x86_64.dmg",
+       "size": 128007417,
+       "sha256": "daf93ca811a4e0c58e806d19fda74cf2f20a0c9f077467627ee827233908f22d",
+       "os": "macos",
+       "arch": "x64",
+       "kind": "dmg",
+       "label": "Intel",
+       "rank": 1
+      },
+      {
+       "name": "eli-creation_0.3.5_amd64.deb",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/eli-creation_0.3.5_amd64.deb",
+       "size": 101561540,
+       "sha256": "36a3873543eb2801088af266ba460bd6443eba795689f33217d87ba230db7da2",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "deb",
+       "label": "Ubuntu, Debian (.deb)",
+       "rank": 1
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-linux-x86_64.run",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-linux-x86_64.run",
+       "size": 146759429,
+       "sha256": "08ec254c24a1c250a45de081fbe8a443b4dfe80f718b69cdd1f6e8e02909c583",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "run",
+       "label": "Self-installing (.run)",
+       "rank": 2
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-linux-x86_64.tar.gz",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-linux-x86_64.tar.gz",
+       "size": 146753732,
+       "sha256": "aa825bc7b9330b57982755b3d53364318c2c823484a80a3cf1a2122f2dd1dbe0",
+       "os": "linux",
+       "arch": "x64",
+       "kind": "tarball",
+       "label": "Unpack and run (.tar.gz)",
+       "rank": 3
+      },
+      {
+       "name": "SHA256SUMS",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/SHA256SUMS",
+       "size": 874,
+       "sha256": "",
+       "os": "any",
+       "kind": "checksums",
+       "label": "Checksums (SHA-256)",
+       "rank": 90
+      },
+      {
+       "name": "ELI_Creation_Station-0.3.5-sbom.cdx.json",
+       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.3.5/ELI_Creation_Station-0.3.5-sbom.cdx.json",
+       "size": 33253,
+       "sha256": "27dd319ec3a48dca22012b87cb78f321150ed6aef35dd8f522f2442650092734",
+       "os": "any",
+       "kind": "sbom",
+       "label": "Software bill of materials",
+       "rank": 91
+      }
+     ]
+    },
     {
      "version": "0.3.4",
      "tag": "v0.3.4",
@@ -3629,111 +3778,6 @@
        "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.2.1/ELI_Creation_Station-0.2.1-sbom.cdx.json",
        "size": 32748,
        "sha256": "6ebfb4e638ec4d182a6a995e401a5e4827e18547e596e0f794c2518d55234626",
-       "os": "any",
-       "kind": "sbom",
-       "label": "Software bill of materials",
-       "rank": 91
-      }
-     ]
-    },
-    {
-     "version": "0.1.0",
-     "tag": "v0.1.0",
-     "date": "2026-11-28",
-     "notes": "ELI Creation Station: platform content, images, video, games and code, made on this machine, with ELI beside you on the project.\n\n**An early build (v0.1.0).** What runs today: posts for each platform, a game design and its browser game, and code through ELI v3's coding agent (each with a main model); images on any machine through ELI v3's procedural renderer, and with a local image model where its files are present; image edits; animatics. Video models, narration, captions, music and 3D are shown in the app with what each machine will need, and arrive in later releases.\n\n## Which file\n\n| Your system | Download |\n|---|---|\n| Linux, nothing to install | `ELI_Creation_Station-…-linux-x86_64.AppImage`: `chmod +x` it and run it |\n| Linux, installed for your user | `ELI_Creation_Station-…-linux-x86_64.run`: `sh <file>` (and `--uninstall` to remove) |\n| Debian, Ubuntu | `eli-creation_…_amd64.deb`: `sudo apt install ./<file>` |\n| Windows 10 or 11, 64-bit | `ELI_Creation_Station-…-windows-x64-setup.exe` |\n| macOS, Apple silicon | `ELI_Creation_Station-…-macos-arm64.dmg` |\n| macOS, Intel | `ELI_Creation_Station-…-macos-x86_64.dmg` |\n\n## Before you run it\n\n- **These builds are not signed.** Windows SmartScreen and macOS Gatekeeper will warn. Check your download against `SHA256SUMS` first: `sha256sum -c SHA256SUMS --ignore-missing`.\n- **An installed copy runs a seven-day trial from its first use**, then needs a licence key: an ELI Creation Station key, or an ELI v3 key that includes it. The terms are in `LICENSE`, shipped with every build.\n- No model ships inside: choose a main model (a GGUF file, or a model server on this machine) in Settings, or open Creation Station from ELI v3 to use ELI v3's.\n\n## Built in this run\n\n| Platform | Result |\n|---|---|\n| Linux | success |\n| Windows | success |\n| macOS | success |\n\n## SHA-256\n\n```\n30d24359928d0e785393e834cca73063aae76b14e30114e96ab81d0c9a589f33  ELI_Creation_Station-0.1.0-linux-x86_64.AppImage\n2a2541e362c3f6f27fb3d3bffc05c5879399509f415c86e3e6f7f2c3e4fb72e2  ELI_Creation_Station-0.1.0-linux-x86_64.run\n6b95996f22676908abd4c9328468d131c1f81ce5299ffd2e677afe473403a6dd  ELI_Creation_Station-0.1.0-linux-x86_64.tar.gz\nae0edf230f33cd4ee9b8adb700544473bca4ff8e6add1f47b32c7dd2683cb920  ELI_Creation_Station-0.1.0-macos-arm64.dmg\n9e9a990f29f3e1e4871a1ec808bcef1aa87313372cfd1fd5bcb72536c9d1779c  ELI_Creation_Station-0.1.0-macos-x86_64.dmg\n8ae9633abbeca8008aa47892f5a5cbb56af19ad8f6862034e804e1ffd4e2cbdd  ELI_Creation_Station-0.1.0-sbom.cdx.json\n0645dbbf09e8f6adb23abf1806f9ca48ee78b208bec7b6cf96d7568f49331fd0  ELI_Creation_Station-0.1.0-windows-x64-setup.exe\n526b06ff77b29d0b506eaca040a8895b56fac01c4ae8fec46f222d99ba9b3428  eli-creation_0.1.0_amd64.deb\n```\n\n",
-     "files": [
-      {
-       "name": "ELI_Creation_Station-0.1.0-linux-x86_64.AppImage",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-linux-x86_64.AppImage",
-       "size": 106068472,
-       "sha256": "30d24359928d0e785393e834cca73063aae76b14e30114e96ab81d0c9a589f33",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "appimage",
-       "label": "AppImage: any distribution, nothing installed",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-macos-arm64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-macos-arm64.dmg",
-       "size": 82600695,
-       "sha256": "ae0edf230f33cd4ee9b8adb700544473bca4ff8e6add1f47b32c7dd2683cb920",
-       "os": "macos",
-       "arch": "arm64",
-       "kind": "dmg",
-       "label": "Apple silicon (M1 and later)",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-windows-x64-setup.exe",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-windows-x64-setup.exe",
-       "size": 54534092,
-       "sha256": "0645dbbf09e8f6adb23abf1806f9ca48ee78b208bec7b6cf96d7568f49331fd0",
-       "os": "windows",
-       "arch": "x64",
-       "kind": "installer",
-       "label": "Installer",
-       "rank": 0
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-macos-x86_64.dmg",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-macos-x86_64.dmg",
-       "size": 91579524,
-       "sha256": "9e9a990f29f3e1e4871a1ec808bcef1aa87313372cfd1fd5bcb72536c9d1779c",
-       "os": "macos",
-       "arch": "x64",
-       "kind": "dmg",
-       "label": "Intel",
-       "rank": 1
-      },
-      {
-       "name": "eli-creation_0.1.0_amd64.deb",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/eli-creation_0.1.0_amd64.deb",
-       "size": 84415604,
-       "sha256": "526b06ff77b29d0b506eaca040a8895b56fac01c4ae8fec46f222d99ba9b3428",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "deb",
-       "label": "Ubuntu, Debian (.deb)",
-       "rank": 1
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-linux-x86_64.run",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-linux-x86_64.run",
-       "size": 122530803,
-       "sha256": "2a2541e362c3f6f27fb3d3bffc05c5879399509f415c86e3e6f7f2c3e4fb72e2",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "run",
-       "label": "Self-installing (.run)",
-       "rank": 2
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-linux-x86_64.tar.gz",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-linux-x86_64.tar.gz",
-       "size": 122525106,
-       "sha256": "6b95996f22676908abd4c9328468d131c1f81ce5299ffd2e677afe473403a6dd",
-       "os": "linux",
-       "arch": "x64",
-       "kind": "tarball",
-       "label": "Unpack and run (.tar.gz)",
-       "rank": 3
-      },
-      {
-       "name": "SHA256SUMS",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/SHA256SUMS",
-       "size": 874,
-       "sha256": "",
-       "os": "any",
-       "kind": "checksums",
-       "label": "Checksums (SHA-256)",
-       "rank": 90
-      },
-      {
-       "name": "ELI_Creation_Station-0.1.0-sbom.cdx.json",
-       "url": "https://github.com/ShadowESC95/ELI_Creation_Station/releases/download/v0.1.0/ELI_Creation_Station-0.1.0-sbom.cdx.json",
-       "size": 37459,
-       "sha256": "8ae9633abbeca8008aa47892f5a5cbb56af19ad8f6862034e804e1ffd4e2cbdd",
        "os": "any",
        "kind": "sbom",
        "label": "Software bill of materials",

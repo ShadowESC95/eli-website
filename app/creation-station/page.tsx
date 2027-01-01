@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { DOWNLOAD } from "../components/chrome";
 import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
-/* Figures from ELI Creation Station's README, docs/HARDWARE.md, docs/MODELS.md and its engines at 0.3.4.
+/* Figures from ELI Creation Station's README, docs/HARDWARE.md, docs/MODELS.md and its engines at 0.3.5.
    Screenshots are the program itself, taken offscreen with an empty profile and no model. */
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const W = 1480, H = 920;
 
 const p: ProductInfo = {
-  kicker: "Add-on · ELI Creation Station 0.3.4 · Windows · macOS · Linux",
+  kicker: "Add-on · ELI Creation Station 0.3.5 · Windows · macOS · Linux",
   name: "ELI Creation Station",
   price: PRICE_LATER, // "19.99"
   priceNote: "one computer · pay once · updates through 1.x · included in the ELI v3 Suite", // the Suite: €49.99
@@ -88,7 +88,7 @@ const p: ProductInfo = {
     { title: "Every output accounted for", body: "Each output carries the models that made it and their licences, and an entry in a tamper-evident ledger." },
   ],
   requirements: [
-    ["Systems", "Windows 10 or 11, x64 (installer); macOS on Apple silicon or Intel (.dmg); Linux x86-64 with glibc 2.35 or newer (AppImage, .run, .deb, archive)."],
+    ["Systems", "Windows 10 or 11, x64 (installer); macOS 14 or newer on Apple silicon or 13.5 or newer on Intel (.dmg); Linux x86-64 with glibc 2.35 or newer (AppImage, .run, .deb, archive)."],
     ["Disk", "85–230 MB to download, depending on the system; models are extra (a 4B main model is about 2.5 GB)."],
     ["Main model", "Optional. Films, ads, music, effects, editing, procedural images, platform cards and the ready-made games need none. Posts, game design and coding need one: a GGUF already on the machine, a local model server (Ollama, LM Studio, a llama.cpp server, vLLM) or ELI v3's model. A 4B model wants about 6 GB of RAM."],
     ["ELI v3", "Not needed. Captions made from a recording need ELI v3 running."],
@@ -105,11 +105,11 @@ const p: ProductInfo = {
         ["T3 12–24 GB", "RTX 4070 Ti–4080, RX 7900, Apple silicon with 32 GB", "A 14B main model"],
         ["T4 24 GB or more", "Workstations, several cards, Apple silicon with 64 GB+", "The largest main models, several specialists at once"],
       ],
-      note: "Image, video, music and 3D models are planned for later releases: 0.3.4 makes images procedurally and does not download models yet.",
+      note: "Image, video, music and 3D models are planned for later releases: 0.3.5 makes images procedurally and does not download models yet.",
     },
   },
   status: [
-    "Version 0.3.4. Run on real hardware on Linux with NVIDIA; processor-only runs are tested in CI on Linux, Windows and macOS.",
+    "Version 0.3.5. Run on real hardware on Linux with NVIDIA; processor-only runs are tested in CI on Linux, Windows and macOS.",
     "The builds are not code-signed: Windows and macOS warn on first launch.",
   ],
   actions: [

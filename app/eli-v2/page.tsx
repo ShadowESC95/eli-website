@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { ProductPage, type ProductInfo } from "../components/product";
 
-/* Figures from ELI v2's README, LICENSE and pyproject.toml at 2.5.56. Screenshots are the program itself,
+/* Figures from ELI v2's README, LICENSE and pyproject.toml at 2.5.58. Screenshots are the program itself,
    taken offscreen with an empty profile. */
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ const W = 1480, H = 920;
 const V2 = "https://github.com/ShadowESC95/ELI_v2.0";
 
 const p: ProductInfo = {
-  kicker: "Free · open source (AGPL-3.0) · ELI v2 2.5.56 · Windows · macOS · Linux",
+  kicker: "Free · open source (AGPL-3.0) · ELI v2 2.5.58 · Windows · macOS · Linux",
   name: "ELI v2",
   price: "",
   priceNote: "GNU AGPL 3.0: use it, change it and share it, at no cost — with its source",
@@ -71,7 +71,7 @@ const p: ProductInfo = {
   ],
   requirements: [
     ["Windows", "Windows 10 or 11, x64: installer, zip or portable; Windows on Arm: portable build."],
-    ["macOS", "Apple silicon: .dmg."],
+    ["macOS", "Apple chip (M1 or later): macOS 14 or newer. Intel: macOS 13.5 or newer, no image generation. A .dmg for each."],
     ["Linux", "x86-64: AppImage, .deb, or the portable package."],
     ["From source", "Python 3.10 or newer."],
     ["Acceleration", "CUDA, Vulkan or Metal, or the processor alone."],

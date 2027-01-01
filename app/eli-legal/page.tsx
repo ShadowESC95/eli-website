@@ -4,7 +4,7 @@ import { DOWNLOAD } from "../components/chrome";
 import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI Legal's README, docs/5_legal_and_compliance/02_eu_ai_act.md, docs/6_manuals and its
-   licence's Product Schedule at 0.8.24. Screenshots are the program itself, taken offscreen with an empty
+   licence's Product Schedule at 0.8.25. Screenshots are the program itself, taken offscreen with an empty
    data folder and a demo administrator. */
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const W = 1480, H = 920;
 
 const p: ProductInfo = {
-  kicker: "Sold on its own · ELI Legal 0.8.24 · Windows · macOS · Linux",
+  kicker: "Sold on its own · ELI Legal 0.8.25 · Windows · macOS · Linux",
   name: "ELI Legal",
   price: PRICE_LATER, // "79.99"
   priceNote: "pay once · updates through 1.x included",
@@ -84,7 +84,7 @@ const p: ProductInfo = {
     { title: "Secure and offline", body: "Databases encrypted with SQLCipher and files with AES-256-GCM; passphrase sign-in with a second factor; a hard offline switch that has the operating system refuse every connection." },
   ],
   requirements: [
-    ["Systems", "Windows 10 or 11, x64 (installer); macOS on Apple silicon or Intel (.dmg); Ubuntu and Debian (.deb); any x86-64 Linux with glibc 2.35 or newer (AppImage, .run, archive)."],
+    ["Systems", "Windows 10 or 11, x64 (installer); macOS 14 or newer on Apple silicon or 13.5 or newer on Intel (.dmg); Ubuntu and Debian (.deb); any x86-64 Linux with glibc 2.35 or newer (AppImage, .run, archive)."],
     ["Without a model", "Any 64-bit processor, 4 GB of RAM, 500 MB of disk plus twice the size of your case documents."],
     ["With a local model", "16 GB of RAM or more (32 GB for larger models), an optional graphics card (NVIDIA, AMD, Intel or Apple), 5–20 GB for the model. A model is optional: without one, facts are chosen by rule and no arguments are drafted."],
     ["ELI v3", "Not needed. On a computer with ELI v3 it can use ELI v3's models and graphics pack."],
