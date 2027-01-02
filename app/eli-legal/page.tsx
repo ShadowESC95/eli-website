@@ -4,7 +4,7 @@ import { DOWNLOAD } from "../components/chrome";
 import { PRICE_LATER, ProductPage, type ProductInfo } from "../components/product";
 
 /* Figures from ELI Legal's README, docs/5_legal_and_compliance/02_eu_ai_act.md, docs/6_manuals and its
-   licence's Product Schedule at 0.8.25. Screenshots are the program itself, taken offscreen with an empty
+   licence's Product Schedule at 0.8.26. Screenshots are the program itself, taken offscreen with an empty
    data folder and a demo administrator. */
 
 export const metadata: Metadata = {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const W = 1480, H = 920;
 
 const p: ProductInfo = {
-  kicker: "Sold on its own · ELI Legal 0.8.25 · Windows · macOS · Linux",
+  kicker: "Sold on its own · ELI Legal 0.8.26 · Windows · macOS · Linux",
   name: "ELI Legal",
   price: PRICE_LATER, // "79.99"
   priceNote: "pay once · updates through 1.x included",
